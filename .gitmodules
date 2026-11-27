@@ -1,3 +1,21 @@
 [submodule "ws_ros2/src/mobot_hardware_interface"]
 	path = ws_ros2/src/mobot_hardware_interface
 	url = https://github.com/shivam-jswl/mobot_hardware_intrerface.git
+[submodule "ws_ros2/src/mobot_robot_control"]
+	path = ws_ros2/src/mobot_robot_control
+	url = https://github.com/shivam-jswl/mobot_robot_control.git
+[submodule "ws_ros2/src/mobot_perception"]
+	path = ws_ros2/src/mobot_perception
+	url = https://github.com/shivam-jswl/mobot_perception.git
+[submodule "ws_ros2/src/mobot_localization"]
+	path = ws_ros2/src/mobot_localization
+	url = https://github.com/shivam-jswl/mobot_localization.git
+[submodule "ws_ros2/src/mobot_description"]
+	path = ws_ros2/src/mobot_description
+	url = https://github.com/shivam-jswl/mobot_description.git
+[submodule "ws_ros2/src/mobot_planning"]
+	path = ws_ros2/src/mobot_planning
+	url = https://github.com/shivam-jswl/mobot_planning.git
+[submodule "ws_ros2/src/mobot_applications"]
+	path = ws_ros2/src/mobot_applications
+	url = https://github.com/shivam-jswl/mobot_applications.git
