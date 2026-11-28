@@ -1,0 +1,1 @@
+/home/shivam/my_project/mobot/build/vision_msgs/rosidl_generator_c/vision_msgs/msg/detail/bounding_box2_d__struct.h

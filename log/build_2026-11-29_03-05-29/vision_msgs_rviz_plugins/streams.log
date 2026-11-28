@@ -1,0 +1,152 @@
+[0.026s] Invoking command in '/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/vision_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/shivam/my_project/mobot/install/vision_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/vision_msgs/vision_msgs_rviz_plugins -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins
+[0.146s] -- The C compiler identification is GNU 13.3.0
+[0.254s] -- The CXX compiler identification is GNU 13.3.0
+[0.283s] -- Detecting C compiler ABI info
+[0.445s] -- Detecting C compiler ABI info - done
+[0.467s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.467s] -- Detecting C compile features
+[0.468s] -- Detecting C compile features - done
+[0.484s] -- Detecting CXX compiler ABI info
+[0.665s] -- Detecting CXX compiler ABI info - done
+[0.686s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.687s] -- Detecting CXX compile features
+[0.688s] -- Detecting CXX compile features - done
+[0.749s] -- Found yaml_cpp_vendor: 9.0.1 (/opt/ros/jazzy/share/yaml_cpp_vendor/cmake)
+[0.749s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[0.755s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.067s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.225s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.315s] -- Found rcpputils: 2.11.4 (/opt/ros/jazzy/share/rcpputils/cmake)
+[1.339s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.418s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.458s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.498s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.535s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.749s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.759s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.994s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.044s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.096s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.318s] -- Found rclpy: 7.1.13 (/opt/ros/jazzy/share/rclpy/cmake)
+[2.324s] -- Found pluginlib: 5.4.6 (/opt/ros/jazzy/share/pluginlib/cmake)
+[2.368s] -- Found rviz_common: 14.1.24 (/opt/ros/jazzy/share/rviz_common/cmake)
+[2.449s] -- Setting OGRE_DIR to: '/opt/ros/jazzy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[2.452s] -- Found OGRE
+[2.452s] --   static     : OFF
+[2.452s] --   components : MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[2.452s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[2.453s] --   media      : /opt/ros/jazzy/opt/rviz_ogre_vendor/share/OGRE/Media
+[2.453s] -- OGRE_LIBRARIES: OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[2.453s] -- OGRE_LIBRARY_DIRS: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib
+[2.453s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[2.453s] -- OGRE_PLUGIN_DIR: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/OGRE
+[2.453s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[2.453s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[2.454s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[2.454s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[2.505s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[2.527s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[2.823s] -- Found X11: /usr/include   
+[2.824s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[2.943s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[2.943s] -- Looking for gethostbyname
+[3.051s] -- Looking for gethostbyname - found
+[3.052s] -- Looking for connect
+[3.159s] -- Looking for connect - found
+[3.159s] -- Looking for remove
+[3.267s] -- Looking for remove - found
+[3.267s] -- Looking for shmat
+[3.379s] -- Looking for shmat - found
+[3.379s] -- Looking for IceConnectionNumber in ICE
+[3.493s] -- Looking for IceConnectionNumber in ICE - found
+[3.805s] -- Found rviz_default_plugins: 14.1.24 (/opt/ros/jazzy/share/rviz_default_plugins/cmake)
+[4.042s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[4.045s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[4.045s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.076s] -- Found vision_msgs: 4.1.1 (/home/shivam/my_project/mobot/install/vision_msgs/share/vision_msgs/cmake)
+[4.111s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.280s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.284s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.284s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/vision_msgs/vision_msgs_rviz_plugins/include>
+[4.284s] -- Configured cppcheck exclude dirs and/or files: 
+[4.287s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.288s] -- Configured cpplint exclude dirs and/or files: 
+[4.289s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.289s] -- Configured 'flake8' exclude dirs and/or files: 
+[4.290s] -- Added test 'lint_cmake' to check CMake code style
+[4.292s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.295s] -- Added test 'uncrustify' to check C / C++ code style
+[4.295s] -- Configured uncrustify additional arguments: 
+[4.296s] -- Added test 'xmllint' to check XML markup files
+[4.300s] -- Configuring done (4.3s)
+[4.356s] -- Generating done (0.0s)
+[4.365s] -- Build files have been written to: /home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins
+[4.384s] Invoked command in '/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins' returned '0': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/vision_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/shivam/my_project/mobot/install/vision_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/vision_msgs/vision_msgs_rviz_plugins -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins
+[4.385s] Invoking command in '/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/vision_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/shivam/my_project/mobot/install/vision_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins -- -j8 -l8
+[4.457s] [  0%] Built target vision_msgs_rviz_plugins_autogen_timestamp_deps
+[4.482s] [  6%] [34m[1mAutomatic MOC for target vision_msgs_rviz_plugins[0m
+[4.536s] [  6%] Built target vision_msgs_rviz_plugins_autogen
+[4.550s] [ 12%] [34m[1mGenerating include/vision_msgs_rviz_plugins/moc_bounding_box_3d_array.cpp[0m
+[4.553s] [ 18%] [34m[1mGenerating include/vision_msgs_rviz_plugins/moc_bounding_box_3d.cpp[0m
+[4.554s] [ 25%] [34m[1mGenerating include/vision_msgs_rviz_plugins/moc_detection_3d.cpp[0m
+[4.555s] [ 31%] [34m[1mGenerating include/vision_msgs_rviz_plugins/moc_detection_3d_array.cpp[0m
+[4.602s] [ 37%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/include/vision_msgs_rviz_plugins/moc_detection_3d.cpp.o[0m
+[4.603s] [ 43%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/include/vision_msgs_rviz_plugins/moc_detection_3d_array.cpp.o[0m
+[4.605s] [ 50%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/vision_msgs_rviz_plugins_autogen/mocs_compilation.cpp.o[0m
+[4.606s] [ 56%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/include/vision_msgs_rviz_plugins/moc_bounding_box_3d.cpp.o[0m
+[4.644s] [ 62%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/src/bounding_box_3d.cpp.o[0m
+[18.102s] [ 68%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/src/detection_3d.cpp.o[0m
+[18.105s] [ 87%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/src/bounding_box_3d_array.cpp.o[0m
+[18.105s] [ 87%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/include/vision_msgs_rviz_plugins/moc_bounding_box_3d_array.cpp.o[0m
+[18.106s] [ 87%] [32mBuilding CXX object CMakeFiles/vision_msgs_rviz_plugins.dir/src/detection_3d_array.cpp.o[0m
+[31.888s] [ 93%] [32m[1mLinking CXX shared library libvision_msgs_rviz_plugins.so[0m
+[35.028s] [100%] Built target vision_msgs_rviz_plugins
+[35.042s] Invoked command in '/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins' returned '0': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/vision_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/shivam/my_project/mobot/install/vision_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins -- -j8 -l8
+[35.043s] Invoking command in '/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/vision_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/shivam/my_project/mobot/install/vision_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins
+[35.053s] -- Install configuration: ""
+[35.053s] -- Execute custom install script
+[35.054s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins//plugins_description.xml
+[35.064s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/environment/library_path.sh
+[35.075s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/environment/library_path.dsv
+[35.086s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/include/vision_msgs_rviz_plugins/vision_msgs_rviz_plugins/bounding_box_3d.hpp
+[35.096s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/include/vision_msgs_rviz_plugins/vision_msgs_rviz_plugins/bounding_box_3d_array.hpp
+[35.107s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/include/vision_msgs_rviz_plugins/vision_msgs_rviz_plugins/bounding_box_3d_common.hpp
+[35.117s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/include/vision_msgs_rviz_plugins/vision_msgs_rviz_plugins/detection_3d.hpp
+[35.128s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/include/vision_msgs_rviz_plugins/vision_msgs_rviz_plugins/detection_3d_array.hpp
+[35.138s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/include/vision_msgs_rviz_plugins/vision_msgs_rviz_plugins/detection_3d_common.hpp
+[35.148s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/include/vision_msgs_rviz_plugins/vision_msgs_rviz_plugins/visibility_control.hpp
+[35.158s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/launch/test_all.launch.py
+[35.168s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/conf/conf.rviz
+[35.178s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/conf/example.yaml
+[35.189s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/icons/classes/BoundingBox3D.png
+[35.199s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/icons/classes/BoundingBox3DArray.png
+[35.209s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/icons/classes/Detection3D.png
+[35.219s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/icons/classes/Detection3DArray.png
+[35.229s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/lib/vision_msgs_rviz_plugins/Detection3DArray.py
+[35.239s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/lib/vision_msgs_rviz_plugins/Detection3D.py
+[35.249s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/lib/vision_msgs_rviz_plugins/BoundingBox3D.py
+[35.260s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/lib/vision_msgs_rviz_plugins/BoundingBox3DArray.py
+[35.273s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/ament_index/resource_index/package_run_dependencies/vision_msgs_rviz_plugins
+[35.284s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/ament_index/resource_index/parent_prefix_path/vision_msgs_rviz_plugins
+[35.294s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/environment/ament_prefix_path.sh
+[35.304s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/environment/ament_prefix_path.dsv
+[35.315s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/environment/path.sh
+[35.325s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/environment/path.dsv
+[35.336s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/local_setup.bash
+[35.346s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/local_setup.sh
+[35.356s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/local_setup.zsh
+[35.366s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/local_setup.dsv
+[35.376s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/package.dsv
+[35.386s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/ament_index/resource_index/packages/vision_msgs_rviz_plugins
+[35.397s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/ament_index/resource_index/rviz_common__pluginlib__plugin/vision_msgs_rviz_plugins
+[35.407s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/cmake/ament_cmake_export_include_directories-extras.cmake
+[35.418s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/cmake/ament_cmake_export_targets-extras.cmake
+[35.431s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/cmake/ament_cmake_export_dependencies-extras.cmake
+[35.442s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/cmake/vision_msgs_rviz_pluginsConfig.cmake
+[35.452s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/cmake/vision_msgs_rviz_pluginsConfig-version.cmake
+[35.463s] -- Symlinking: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/package.xml
+[35.474s] -- Installing: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/lib/libvision_msgs_rviz_plugins.so
+[35.489s] -- Set non-toolchain portion of runtime path of "/home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/lib/libvision_msgs_rviz_plugins.so" to ""
+[35.489s] -- Installing: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/cmake/vision_msgs_rviz_pluginsExport.cmake
+[35.489s] -- Installing: /home/shivam/my_project/mobot/install/vision_msgs_rviz_plugins/share/vision_msgs_rviz_plugins/cmake/vision_msgs_rviz_pluginsExport-noconfig.cmake
+[35.492s] Invoked command in '/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins' returned '0': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/vision_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/vision_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/shivam/my_project/mobot/install/vision_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins

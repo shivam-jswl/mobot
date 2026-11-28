@@ -1,0 +1,22 @@
+[0.061s] Invoking command in '/home/shivam/my_project/mobot/build/image_transport': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shivam/my_project/mobot/build/image_transport -- -j8 -l8
+[3.001s] [  2%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[3.001s] [  5%] [34m[1mGenerating image_transport/version.h[0m
+[3.002s] [  8%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[3.002s] [ 11%] [32mBuilding CXX object CMakeFiles/republish.dir/rclcpp_components/node_main_republish.cpp.o[0m
+[3.002s] [ 11%] Built target ament_generate_version_header__image_transport
+[3.002s] [ 14%] [32mBuilding CXX object CMakeFiles/image_transport.dir/src/publisher.cpp.o[0m
+[3.002s] [ 17%] [32mBuilding CXX object CMakeFiles/image_transport.dir/src/camera_common.cpp.o[0m
+[3.002s] [ 20%] [32mBuilding CXX object CMakeFiles/image_transport.dir/src/single_subscriber_publisher.cpp.o[0m
+[3.003s] [ 22%] [32mBuilding CXX object CMakeFiles/image_transport.dir/src/camera_publisher.cpp.o[0m
+[3.003s] [ 25%] [32mBuilding CXX object CMakeFiles/image_transport.dir/src/subscriber.cpp.o[0m
+[3.003s] [ 28%] [32mBuilding CXX object CMakeFiles/image_transport.dir/src/camera_subscriber.cpp.o[0m
+[5.782s] [ 31%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[6.014s] [ 31%] Built target gtest_main
+[6.053s] [ 34%] [32mBuilding CXX object CMakeFiles/image_transport.dir/src/image_transport.cpp.o[0m
+[17.512s] [ 37%] [32m[1mLinking CXX executable republish[0m
+[18.324s] [ 37%] Built target republish
+[21.713s] [ 40%] [32m[1mLinking CXX static library libgtest.a[0m
+[21.929s] [ 40%] Built target gtest
+[24.528s] gmake[2]: *** [CMakeFiles/image_transport.dir/build.make:146: CMakeFiles/image_transport.dir/src/camera_subscriber.cpp.o] Interrupt
+[24.529s] gmake[1]: *** [CMakeFiles/Makefile2:179: CMakeFiles/image_transport.dir/all] Interrupt
+[24.530s] gmake: *** [Makefile:146: all] Interrupt

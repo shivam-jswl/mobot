@@ -1,0 +1,1 @@
+/home/shivam/my_project/mobot/build/vision_msgs/rosidl_generator_rs/vision_msgs/rust/src/lib.rs

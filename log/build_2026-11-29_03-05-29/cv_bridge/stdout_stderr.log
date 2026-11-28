@@ -1,0 +1,65 @@
+[ 11%] Built target gtest_main
+[ 33%] Built target cv_bridge
+[ 44%] Built target gtest
+[ 44%] Built target ament_cmake_python_symlink_cv_bridge
+[ 50%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module_opencv4.cpp.o[0m
+[ 55%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o[0m
+[ 61%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o[0m
+[ 66%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest.cpp.o[0m
+[ 72%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o[0m
+[ 77%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest2.cpp.o[0m
+[ 83%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_rgb_colors.cpp.o[0m
+running egg_info
+writing cv_bridge.egg-info/PKG-INFO
+writing dependency_links to cv_bridge.egg-info/dependency_links.txt
+writing top-level names to cv_bridge.egg-info/top_level.txt
+reading manifest file 'cv_bridge.egg-info/SOURCES.txt'
+writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[ 83%] Built target ament_cmake_python_build_cv_bridge_egg
+[ 88%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_dynamic_scaling.cpp.o[0m
+[ 94%] [32m[1mLinking CXX shared module boost/cv_bridge_boost.so[0m
+[ 94%] Built target cv_bridge_boost
+[100%] [32m[1mLinking CXX executable cv_bridge-utest[0m
+[100%] Built target cv_bridge-utest
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/pythonpath.sh
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/pythonpath.dsv
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/__init__.py
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/core.py
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/cv_bridge_export.h
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/boost//cv_bridge_boost.so
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/cv_bridge.hpp
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/cv_mat_sensor_msgs_image_type_adapter.hpp
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/rgb_colors.hpp
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/visibility_control.h
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/visibility_control.hpp
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/libcv_bridge.so
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/ament_index/resource_index/package_run_dependencies/cv_bridge
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/ament_index/resource_index/parent_prefix_path/cv_bridge
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.sh
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.dsv
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/path.sh
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/path.dsv
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.bash
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.sh
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.zsh
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.dsv
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/package.dsv
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/ament_index/resource_index/packages/cv_bridge
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/cv_bridge-extras.cmake
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig.cmake
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig-version.cmake
+-- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/package.xml
+Listing '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge'...
+Compiling '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/__init__.py'...
+Listing '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/boost'...
+Compiling '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/core.py'...
+-- Installing: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport.cmake
+-- Installing: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport-noconfig.cmake

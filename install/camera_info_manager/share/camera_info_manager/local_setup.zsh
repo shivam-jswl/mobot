@@ -1,0 +1,1 @@
+/home/shivam/my_project/mobot/build/camera_info_manager/ament_cmake_environment_hooks/local_setup.zsh

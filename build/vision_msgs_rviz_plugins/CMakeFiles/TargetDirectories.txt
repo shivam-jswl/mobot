@@ -1,0 +1,12 @@
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/uninstall.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/vision_msgs_rviz_plugins_uninstall.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/vision_msgs_rviz_plugins.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/test.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/edit_cache.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/rebuild_cache.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/list_install_components.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/install.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/install/local.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/install/strip.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/vision_msgs_rviz_plugins_autogen_timestamp_deps.dir
+/home/shivam/my_project/mobot/build/vision_msgs_rviz_plugins/CMakeFiles/vision_msgs_rviz_plugins_autogen.dir

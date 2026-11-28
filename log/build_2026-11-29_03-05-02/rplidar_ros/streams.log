@@ -1,0 +1,28 @@
+[2.995s] Invoking command in '/home/shivam/my_project/mobot/build/rplidar_ros': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_hardware_interface/lidar_drivers/rplidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/rplidar_ros
+[3.100s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[3.100s]   Compatibility with CMake < 3.5 will be removed from a future version of
+[3.100s]   CMake.
+[3.100s] 
+[3.100s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[3.100s]   CMake that the project does not need compatibility with older versions.
+[3.101s] 
+[3.101s] [0m
+[3.318s] [31mCMake Error at CMakeLists.txt:16 (find_package):
+[3.319s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[3.319s]   asked CMake to find a package configuration file provided by "catkin", but
+[3.319s]   CMake did not find one.
+[3.319s] 
+[3.319s]   Could not find a package configuration file provided by "catkin" with any
+[3.320s]   of the following names:
+[3.320s] 
+[3.320s]     catkinConfig.cmake
+[3.320s]     catkin-config.cmake
+[3.320s] 
+[3.320s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[3.321s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[3.321s]   provides a separate development package or SDK, be sure it has been
+[3.321s]   installed.
+[3.321s] 
+[3.321s] [0m
+[3.336s] -- Configuring incomplete, errors occurred!
+[3.354s] Invoked command in '/home/shivam/my_project/mobot/build/rplidar_ros' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_hardware_interface/lidar_drivers/rplidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/rplidar_ros

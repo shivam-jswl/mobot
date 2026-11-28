@@ -1,0 +1,9 @@
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/uninstall.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/vision_opencv_uninstall.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/test.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/edit_cache.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/rebuild_cache.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/list_install_components.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/install.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/install/local.dir
+/home/shivam/my_project/mobot/build/vision_opencv/CMakeFiles/install/strip.dir

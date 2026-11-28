@@ -1,0 +1,3 @@
+/home/shivam/my_project/mobot/install/camera_info_manager/lib/libcamera_info_manager.so
+/home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/export_camera_info_managerExport.cmake
+/home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/export_camera_info_managerExport-noconfig.cmake

@@ -1,0 +1,615 @@
+[0.000000] (-) TimerEvent: {}
+[0.000768] (camera_calibration_parsers) JobQueued: {'identifier': 'camera_calibration_parsers', 'dependencies': OrderedDict()}
+[0.001074] (camera_info_manager_py) JobQueued: {'identifier': 'camera_info_manager_py', 'dependencies': OrderedDict()}
+[0.001449] (cv_bridge) JobQueued: {'identifier': 'cv_bridge', 'dependencies': OrderedDict()}
+[0.001544] (image_geometry) JobQueued: {'identifier': 'image_geometry', 'dependencies': OrderedDict()}
+[0.001594] (image_transport) JobQueued: {'identifier': 'image_transport', 'dependencies': OrderedDict()}
+[0.001651] (rplidar_ros) JobQueued: {'identifier': 'rplidar_ros', 'dependencies': OrderedDict()}
+[0.001707] (vision_msgs) JobQueued: {'identifier': 'vision_msgs', 'dependencies': OrderedDict()}
+[0.001727] (camera_info_manager) JobQueued: {'identifier': 'camera_info_manager', 'dependencies': OrderedDict({'camera_calibration_parsers': '/home/shivam/my_project/mobot/install/camera_calibration_parsers'})}
+[0.001802] (opencv_tests) JobQueued: {'identifier': 'opencv_tests', 'dependencies': OrderedDict({'cv_bridge': '/home/shivam/my_project/mobot/install/cv_bridge'})}
+[0.001838] (vision_msgs_rviz_plugins) JobQueued: {'identifier': 'vision_msgs_rviz_plugins', 'dependencies': OrderedDict({'vision_msgs': '/home/shivam/my_project/mobot/install/vision_msgs'})}
+[0.001872] (vision_opencv) JobQueued: {'identifier': 'vision_opencv', 'dependencies': OrderedDict({'cv_bridge': '/home/shivam/my_project/mobot/install/cv_bridge', 'image_geometry': '/home/shivam/my_project/mobot/install/image_geometry'})}
+[0.001968] (image_common) JobQueued: {'identifier': 'image_common', 'dependencies': OrderedDict({'camera_calibration_parsers': '/home/shivam/my_project/mobot/install/camera_calibration_parsers', 'image_transport': '/home/shivam/my_project/mobot/install/image_transport', 'camera_info_manager': '/home/shivam/my_project/mobot/install/camera_info_manager'})}
+[0.001993] (camera_calibration_parsers) JobStarted: {'identifier': 'camera_calibration_parsers'}
+[0.014648] (cv_bridge) JobStarted: {'identifier': 'cv_bridge'}
+[0.021090] (image_geometry) JobStarted: {'identifier': 'image_geometry'}
+[0.024988] (image_transport) JobStarted: {'identifier': 'image_transport'}
+[0.029171] (vision_msgs) JobStarted: {'identifier': 'vision_msgs'}
+[0.034700] (camera_info_manager_py) JobStarted: {'identifier': 'camera_info_manager_py'}
+[0.053652] (rplidar_ros) JobStarted: {'identifier': 'rplidar_ros'}
+[0.061947] (camera_calibration_parsers) JobProgress: {'identifier': 'camera_calibration_parsers', 'progress': 'cmake'}
+[0.063468] (camera_calibration_parsers) JobProgress: {'identifier': 'camera_calibration_parsers', 'progress': 'build'}
+[0.063568] (camera_calibration_parsers) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shivam/my_project/mobot/build/camera_calibration_parsers', '--', '-j8', '-l8'], 'cwd': '/home/shivam/my_project/mobot/build/camera_calibration_parsers', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'shivam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shivam', 'OLDPWD': '/home/shivam/my_project/mobot/ws_ros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2360', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '24308', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'shivam', 'JOURNAL_STREAM': '10:19437', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'shivam', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/shivam-GL553VD:@/tmp/.ICE-unix/2745,unix/shivam-GL553VD:/tmp/.ICE-unix/2745', 'INVOCATION_ID': 'c4ec75f3e6bd4fa497753c238be218f6', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:979b44fe-a89a-4d4b-99d3-2d9913fbb88b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/shivam/my_project/mobot/build/camera_calibration_parsers', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.068900] (cv_bridge) JobProgress: {'identifier': 'cv_bridge', 'progress': 'cmake'}
+[0.070221] (cv_bridge) JobProgress: {'identifier': 'cv_bridge', 'progress': 'build'}
+[0.071303] (cv_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shivam/my_project/mobot/build/cv_bridge', '--', '-j8', '-l8'], 'cwd': '/home/shivam/my_project/mobot/build/cv_bridge', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'shivam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shivam', 'OLDPWD': '/home/shivam/my_project/mobot/ws_ros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2360', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '24308', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'shivam', 'JOURNAL_STREAM': '10:19437', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'shivam', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/shivam-GL553VD:@/tmp/.ICE-unix/2745,unix/shivam-GL553VD:/tmp/.ICE-unix/2745', 'INVOCATION_ID': 'c4ec75f3e6bd4fa497753c238be218f6', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:979b44fe-a89a-4d4b-99d3-2d9913fbb88b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/shivam/my_project/mobot/build/cv_bridge', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.074266] (image_geometry) JobProgress: {'identifier': 'image_geometry', 'progress': 'cmake'}
+[0.074727] (image_geometry) JobProgress: {'identifier': 'image_geometry', 'progress': 'build'}
+[0.075500] (image_geometry) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shivam/my_project/mobot/build/image_geometry', '--', '-j8', '-l8'], 'cwd': '/home/shivam/my_project/mobot/build/image_geometry', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'shivam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shivam', 'OLDPWD': '/home/shivam/my_project/mobot/ws_ros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2360', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '24308', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'shivam', 'JOURNAL_STREAM': '10:19437', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'shivam', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/shivam-GL553VD:@/tmp/.ICE-unix/2745,unix/shivam-GL553VD:/tmp/.ICE-unix/2745', 'INVOCATION_ID': 'c4ec75f3e6bd4fa497753c238be218f6', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:979b44fe-a89a-4d4b-99d3-2d9913fbb88b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/shivam/my_project/mobot/build/image_geometry', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.080315] (image_transport) JobProgress: {'identifier': 'image_transport', 'progress': 'cmake'}
+[0.081321] (image_transport) JobProgress: {'identifier': 'image_transport', 'progress': 'build'}
+[0.082290] (image_transport) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shivam/my_project/mobot/build/image_transport', '--', '-j8', '-l8'], 'cwd': '/home/shivam/my_project/mobot/build/image_transport', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'shivam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shivam', 'OLDPWD': '/home/shivam/my_project/mobot/ws_ros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2360', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '24308', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'shivam', 'JOURNAL_STREAM': '10:19437', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'shivam', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/shivam-GL553VD:@/tmp/.ICE-unix/2745,unix/shivam-GL553VD:/tmp/.ICE-unix/2745', 'INVOCATION_ID': 'c4ec75f3e6bd4fa497753c238be218f6', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:979b44fe-a89a-4d4b-99d3-2d9913fbb88b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/shivam/my_project/mobot/build/image_transport', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.086737] (vision_msgs) JobProgress: {'identifier': 'vision_msgs', 'progress': 'cmake'}
+[0.087178] (vision_msgs) JobProgress: {'identifier': 'vision_msgs', 'progress': 'build'}
+[0.087849] (vision_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/shivam/my_project/mobot/build/vision_msgs', '--', '-j8', '-l8'], 'cwd': '/home/shivam/my_project/mobot/build/vision_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'shivam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shivam', 'OLDPWD': '/home/shivam/my_project/mobot/ws_ros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2360', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '24308', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'shivam', 'JOURNAL_STREAM': '10:19437', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'shivam', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/shivam-GL553VD:@/tmp/.ICE-unix/2745,unix/shivam-GL553VD:/tmp/.ICE-unix/2745', 'INVOCATION_ID': 'c4ec75f3e6bd4fa497753c238be218f6', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:979b44fe-a89a-4d4b-99d3-2d9913fbb88b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/shivam/my_project/mobot/build/vision_msgs', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099830] (-) TimerEvent: {}
+[0.206432] (-) TimerEvent: {}
+[0.307372] (-) TimerEvent: {}
+[0.408240] (-) TimerEvent: {}
+[0.516181] (-) TimerEvent: {}
+[0.622181] (-) TimerEvent: {}
+[0.722505] (-) TimerEvent: {}
+[0.822848] (-) TimerEvent: {}
+[0.931225] (-) TimerEvent: {}
+[1.034184] (-) TimerEvent: {}
+[1.134514] (-) TimerEvent: {}
+[1.236181] (-) TimerEvent: {}
+[1.343186] (-) TimerEvent: {}
+[1.443538] (-) TimerEvent: {}
+[1.548186] (-) TimerEvent: {}
+[1.655220] (-) TimerEvent: {}
+[1.759182] (-) TimerEvent: {}
+[1.859549] (-) TimerEvent: {}
+[1.964197] (-) TimerEvent: {}
+[2.064553] (-) TimerEvent: {}
+[2.166225] (-) TimerEvent: {}
+[2.270219] (-) TimerEvent: {}
+[2.372185] (-) TimerEvent: {}
+[2.478213] (-) TimerEvent: {}
+[2.578811] (-) TimerEvent: {}
+[2.684183] (-) TimerEvent: {}
+[2.791190] (-) TimerEvent: {}
+[2.891537] (-) TimerEvent: {}
+[2.995904] (-) TimerEvent: {}
+[2.997961] (camera_calibration_parsers) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[2.998325] (camera_calibration_parsers) StdoutLine: {'line': b'[ 13%] \x1b[34m\x1b[1mGenerating camera_calibration_parsers/version.h\x1b[0m\n'}
+[2.998508] (camera_calibration_parsers) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[2.998668] (camera_calibration_parsers) StdoutLine: {'line': b'[ 20%] Built target ament_generate_version_header__camera_calibration_parsers\n'}
+[2.998827] (camera_calibration_parsers) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/camera_calibration_parsers.dir/src/parse.cpp.o\x1b[0m\n'}
+[2.998977] (camera_calibration_parsers) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/camera_calibration_parsers.dir/src/parse_yml.cpp.o\x1b[0m\n'}
+[2.999219] (camera_calibration_parsers) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/camera_calibration_parsers.dir/src/parse_ini.cpp.o\x1b[0m\n'}
+[3.007705] (cv_bridge) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[3.008577] (cv_bridge) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/rgb_colors.cpp.o\x1b[0m\n'}
+[3.011529] (cv_bridge) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[3.011740] (cv_bridge) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/cv_mat_sensor_msgs_image_type_adapter.cpp.o\x1b[0m\n'}
+[3.011888] (cv_bridge) StdoutLine: {'line': b'[ 22%] Built target ament_cmake_python_symlink_cv_bridge\n'}
+[3.012044] (cv_bridge) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/cv_bridge.cpp.o\x1b[0m\n'}
+[3.012268] (cv_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[3.012415] (cv_bridge) StdoutLine: {'line': b'creating cv_bridge.egg-info\n'}
+[3.013469] (cv_bridge) StdoutLine: {'line': b'writing cv_bridge.egg-info/PKG-INFO\n'}
+[3.013669] (cv_bridge) StdoutLine: {'line': b'writing dependency_links to cv_bridge.egg-info/dependency_links.txt\n'}
+[3.013842] (cv_bridge) StdoutLine: {'line': b'writing top-level names to cv_bridge.egg-info/top_level.txt\n'}
+[3.013992] (cv_bridge) StdoutLine: {'line': b"writing manifest file 'cv_bridge.egg-info/SOURCES.txt'\n"}
+[3.016686] (image_geometry) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[3.016985] (image_geometry) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[3.017171] (image_geometry) StdoutLine: {'line': b'[ 23%] Built target ament_cmake_python_symlink_image_geometry\n'}
+[3.017336] (image_geometry) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/image_geometry.dir/src/stereo_camera_model.cpp.o\x1b[0m\n'}
+[3.017487] (image_geometry) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/image_geometry.dir/src/pinhole_camera_model.cpp.o\x1b[0m\n'}
+[3.022725] (image_transport) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[3.026480] (image_transport) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating image_transport/version.h\x1b[0m\n'}
+[3.026655] (image_transport) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[3.026827] (image_transport) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/republish.dir/rclcpp_components/node_main_republish.cpp.o\x1b[0m\n'}
+[3.026973] (image_transport) StdoutLine: {'line': b'[ 11%] Built target ament_generate_version_header__image_transport\n'}
+[3.027123] (image_transport) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/image_transport.dir/src/publisher.cpp.o\x1b[0m\n'}
+[3.027302] (image_transport) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/image_transport.dir/src/camera_common.cpp.o\x1b[0m\n'}
+[3.027452] (image_transport) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/image_transport.dir/src/single_subscriber_publisher.cpp.o\x1b[0m\n'}
+[3.027601] (image_transport) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/image_transport.dir/src/camera_publisher.cpp.o\x1b[0m\n'}
+[3.027752] (image_transport) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/image_transport.dir/src/subscriber.cpp.o\x1b[0m\n'}
+[3.027899] (image_transport) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/image_transport.dir/src/camera_subscriber.cpp.o\x1b[0m\n'}
+[3.041688] (rplidar_ros) JobProgress: {'identifier': 'rplidar_ros', 'progress': 'cmake'}
+[3.047788] (rplidar_ros) Command: {'cmd': ['/usr/bin/cmake', '/home/shivam/my_project/mobot/ws_ros2/src/mobot_hardware_interface/lidar_drivers/rplidar_ros', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCATKIN_SYMLINK_INSTALL=ON', '-DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/rplidar_ros'], 'cwd': '/home/shivam/my_project/mobot/build/rplidar_ros', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'shivam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shivam', 'OLDPWD': '/home/shivam/my_project/mobot/ws_ros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2360', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '24308', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'shivam', 'JOURNAL_STREAM': '10:19437', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'shivam', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/shivam-GL553VD:@/tmp/.ICE-unix/2745,unix/shivam-GL553VD:/tmp/.ICE-unix/2745', 'INVOCATION_ID': 'c4ec75f3e6bd4fa497753c238be218f6', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:979b44fe-a89a-4d4b-99d3-2d9913fbb88b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/shivam/my_project/mobot/build/rplidar_ros', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[3.049082] (vision_msgs) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[3.049342] (vision_msgs) StdoutLine: {'line': b'[  0%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[3.049500] (vision_msgs) StdoutLine: {'line': b'[  0%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[3.049647] (vision_msgs) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[3.049791] (vision_msgs) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_symlink_vision_msgs\n'}
+[3.049927] (vision_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[3.050061] (vision_msgs) StdoutLine: {'line': b'creating vision_msgs.egg-info\n'}
+[3.050223] (vision_msgs) StdoutLine: {'line': b'writing vision_msgs.egg-info/PKG-INFO\n'}
+[3.050367] (vision_msgs) StdoutLine: {'line': b'writing dependency_links to vision_msgs.egg-info/dependency_links.txt\n'}
+[3.050500] (vision_msgs) StdoutLine: {'line': b'writing top-level names to vision_msgs.egg-info/top_level.txt\n'}
+[3.050633] (vision_msgs) StdoutLine: {'line': b"writing manifest file 'vision_msgs.egg-info/SOURCES.txt'\n"}
+[3.050766] (vision_msgs) StdoutLine: {'line': b"reading manifest file 'vision_msgs.egg-info/SOURCES.txt'\n"}
+[3.050897] (vision_msgs) StdoutLine: {'line': b"writing manifest file 'vision_msgs.egg-info/SOURCES.txt'\n"}
+[3.051032] (vision_msgs) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_build_vision_msgs_egg\n'}
+[3.096024] (-) TimerEvent: {}
+[3.132263] (cv_bridge) StdoutLine: {'line': b"reading manifest file 'cv_bridge.egg-info/SOURCES.txt'\n"}
+[3.144985] (cv_bridge) StdoutLine: {'line': b"writing manifest file 'cv_bridge.egg-info/SOURCES.txt'\n"}
+[3.153324] (rplidar_ros) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[3.153637] (rplidar_ros) StderrLine: {'line': b'  Compatibility with CMake < 3.5 will be removed from a future version of\n'}
+[3.153804] (rplidar_ros) StderrLine: {'line': b'  CMake.\n'}
+[3.153953] (rplidar_ros) StderrLine: {'line': b'\n'}
+[3.154088] (rplidar_ros) StderrLine: {'line': b'  Update the VERSION argument <min> value or use a ...<max> suffix to tell\n'}
+[3.154253] (rplidar_ros) StderrLine: {'line': b'  CMake that the project does not need compatibility with older versions.\n'}
+[3.154402] (rplidar_ros) StderrLine: {'line': b'\n'}
+[3.154540] (rplidar_ros) StderrLine: {'line': b'\x1b[0m\n'}
+[3.204387] (-) TimerEvent: {}
+[3.314208] (-) TimerEvent: {}
+[3.372199] (rplidar_ros) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:16 (find_package):\n'}
+[3.372487] (rplidar_ros) StderrLine: {'line': b'  By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[3.372706] (rplidar_ros) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "catkin", but\n'}
+[3.372865] (rplidar_ros) StderrLine: {'line': b'  CMake did not find one.\n'}
+[3.373015] (rplidar_ros) StderrLine: {'line': b'\n'}
+[3.373201] (rplidar_ros) StderrLine: {'line': b'  Could not find a package configuration file provided by "catkin" with any\n'}
+[3.373358] (rplidar_ros) StderrLine: {'line': b'  of the following names:\n'}
+[3.373519] (rplidar_ros) StderrLine: {'line': b'\n'}
+[3.373676] (rplidar_ros) StderrLine: {'line': b'    catkinConfig.cmake\n'}
+[3.373836] (rplidar_ros) StderrLine: {'line': b'    catkin-config.cmake\n'}
+[3.373986] (rplidar_ros) StderrLine: {'line': b'\n'}
+[3.374154] (rplidar_ros) StderrLine: {'line': b'  Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set\n'}
+[3.374334] (rplidar_ros) StderrLine: {'line': b'  "catkin_DIR" to a directory containing one of the above files.  If "catkin"\n'}
+[3.374487] (rplidar_ros) StderrLine: {'line': b'  provides a separate development package or SDK, be sure it has been\n'}
+[3.374689] (rplidar_ros) StderrLine: {'line': b'  installed.\n'}
+[3.374828] (rplidar_ros) StderrLine: {'line': b'\n'}
+[3.374969] (rplidar_ros) StderrLine: {'line': b'\x1b[0m\n'}
+[3.389366] (rplidar_ros) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[3.407196] (rplidar_ros) CommandEnded: {'returncode': 1}
+[3.417205] (-) TimerEvent: {}
+[3.435619] (cv_bridge) StdoutLine: {'line': b'[ 27%] Built target ament_cmake_python_build_cv_bridge_egg\n'}
+[3.543254] (-) TimerEvent: {}
+[3.547369] (rplidar_ros) JobEnded: {'identifier': 'rplidar_ros', 'rc': 1}
+[3.608238] (image_geometry) StdoutLine: {'line': b'running egg_info\n'}
+[3.609607] (image_geometry) StdoutLine: {'line': b'creating image_geometry.egg-info\n'}
+[3.643380] (-) TimerEvent: {}
+[3.749237] (-) TimerEvent: {}
+[3.823637] (image_geometry) StdoutLine: {'line': b'writing image_geometry.egg-info/PKG-INFO\n'}
+[3.824040] (image_geometry) StdoutLine: {'line': b'writing dependency_links to image_geometry.egg-info/dependency_links.txt\n'}
+[3.824389] (image_geometry) StdoutLine: {'line': b'writing top-level names to image_geometry.egg-info/top_level.txt\n'}
+[3.824907] (image_geometry) StdoutLine: {'line': b"writing manifest file 'image_geometry.egg-info/SOURCES.txt'\n"}
+[3.849300] (-) TimerEvent: {}
+[3.951547] (-) TimerEvent: {}
+[4.058198] (-) TimerEvent: {}
+[4.160208] (-) TimerEvent: {}
+[4.261243] (-) TimerEvent: {}
+[4.289775] (image_geometry) StdoutLine: {'line': b"reading manifest file 'image_geometry.egg-info/SOURCES.txt'\n"}
+[4.291716] (image_geometry) StdoutLine: {'line': b"writing manifest file 'image_geometry.egg-info/SOURCES.txt'\n"}
+[4.296563] (vision_msgs) StdoutLine: {'line': b'[  0%] Built target vision_msgs__rs\n'}
+[4.361342] (-) TimerEvent: {}
+[4.469217] (-) TimerEvent: {}
+[4.498305] (image_geometry) StdoutLine: {'line': b'[ 30%] Built target ament_cmake_python_build_image_geometry_egg\n'}
+[4.569353] (-) TimerEvent: {}
+[4.671434] (-) TimerEvent: {}
+[4.779201] (-) TimerEvent: {}
+[4.881288] (-) TimerEvent: {}
+[4.981762] (-) TimerEvent: {}
+[5.083344] (-) TimerEvent: {}
+[5.191242] (-) TimerEvent: {}
+[5.293237] (-) TimerEvent: {}
+[5.395234] (-) TimerEvent: {}
+[5.495767] (-) TimerEvent: {}
+[5.603204] (-) TimerEvent: {}
+[5.709221] (-) TimerEvent: {}
+[5.807271] (image_transport) StdoutLine: {'line': b'[ 31%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[5.809350] (-) TimerEvent: {}
+[5.823216] (vision_msgs) StdoutLine: {'line': b'[  1%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[5.909515] (-) TimerEvent: {}
+[5.972171] (vision_msgs) StdoutLine: {'line': b'[  1%] Built target gtest_main\n'}
+[6.009620] (-) TimerEvent: {}
+[6.038560] (image_transport) StdoutLine: {'line': b'[ 31%] Built target gtest_main\n'}
+[6.077906] (image_transport) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/image_transport.dir/src/image_transport.cpp.o\x1b[0m\n'}
+[6.109739] (-) TimerEvent: {}
+[6.128971] (cv_bridge) StdoutLine: {'line': b'[ 33%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[6.212231] (-) TimerEvent: {}
+[6.297228] (cv_bridge) StdoutLine: {'line': b'[ 33%] Built target gtest_main\n'}
+[6.313204] (-) TimerEvent: {}
+[6.413627] (-) TimerEvent: {}
+[6.517214] (-) TimerEvent: {}
+[6.620202] (-) TimerEvent: {}
+[6.723211] (-) TimerEvent: {}
+[6.823669] (-) TimerEvent: {}
+[6.925704] (-) TimerEvent: {}
+[7.030202] (-) TimerEvent: {}
+[7.133206] (-) TimerEvent: {}
+[7.236202] (-) TimerEvent: {}
+[7.339210] (-) TimerEvent: {}
+[7.442213] (-) TimerEvent: {}
+[7.545254] (-) TimerEvent: {}
+[7.645744] (-) TimerEvent: {}
+[7.746141] (-) TimerEvent: {}
+[7.849214] (-) TimerEvent: {}
+[7.930036] (vision_msgs) StdoutLine: {'line': b'[  1%] Built target vision_msgs__rosidl_generator_type_description\n'}
+[7.953210] (-) TimerEvent: {}
+[7.981352] (vision_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[8.049293] (vision_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[8.055225] (-) TimerEvent: {}
+[8.158151] (-) TimerEvent: {}
+[8.261051] (-) TimerEvent: {}
+[8.369201] (-) TimerEvent: {}
+[8.469651] (-) TimerEvent: {}
+[8.570222] (-) TimerEvent: {}
+[8.670760] (-) TimerEvent: {}
+[8.774569] (-) TimerEvent: {}
+[8.784516] (image_geometry) StdoutLine: {'line': b'[ 38%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[8.859108] (image_geometry) StdoutLine: {'line': b'[ 38%] Built target gtest_main\n'}
+[8.877237] (-) TimerEvent: {}
+[8.977657] (-) TimerEvent: {}
+[9.078113] (-) TimerEvent: {}
+[9.184217] (-) TimerEvent: {}
+[9.286274] (-) TimerEvent: {}
+[9.386690] (-) TimerEvent: {}
+[9.433207] (camera_calibration_parsers) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[9.486803] (-) TimerEvent: {}
+[9.577324] (camera_calibration_parsers) StdoutLine: {'line': b'[ 46%] Built target gtest_main\n'}
+[9.586916] (-) TimerEvent: {}
+[9.687324] (-) TimerEvent: {}
+[9.791028] (-) TimerEvent: {}
+[9.894820] (-) TimerEvent: {}
+[9.996193] (-) TimerEvent: {}
+[10.096559] (-) TimerEvent: {}
+[10.196936] (-) TimerEvent: {}
+[10.298191] (-) TimerEvent: {}
+[10.399252] (-) TimerEvent: {}
+[10.499805] (-) TimerEvent: {}
+[10.515257] (camera_info_manager_py) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/shivam/my_project/mobot/build/camera_info_manager_py/build', '--no-deps', 'symlink_data'], 'cwd': '/home/shivam/my_project/mobot/build/camera_info_manager_py', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'shivam', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/shivam', 'OLDPWD': '/home/shivam/my_project/mobot/ws_ros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2360', 'SYSTEMD_EXEC_PID': '2905', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '24308', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'shivam', 'JOURNAL_STREAM': '10:19437', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'shivam', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/shivam-GL553VD:@/tmp/.ICE-unix/2745,unix/shivam-GL553VD:/tmp/.ICE-unix/2745', 'INVOCATION_ID': 'c4ec75f3e6bd4fa497753c238be218f6', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:979b44fe-a89a-4d4b-99d3-2d9913fbb88b', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/shivam/my_project/mobot/build/camera_info_manager_py', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/shivam/my_project/mobot/build/camera_info_manager_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shivam/my_project/mobot/install/camera_info_manager_py/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[10.608207] (-) TimerEvent: {}
+[10.708625] (-) TimerEvent: {}
+[10.812220] (-) TimerEvent: {}
+[10.912610] (-) TimerEvent: {}
+[11.013016] (-) TimerEvent: {}
+[11.113411] (-) TimerEvent: {}
+[11.221211] (-) TimerEvent: {}
+[11.321655] (-) TimerEvent: {}
+[11.422036] (-) TimerEvent: {}
+[11.525242] (-) TimerEvent: {}
+[11.625650] (-) TimerEvent: {}
+[11.729198] (-) TimerEvent: {}
+[11.832215] (-) TimerEvent: {}
+[11.932656] (-) TimerEvent: {}
+[12.036205] (-) TimerEvent: {}
+[12.136668] (-) TimerEvent: {}
+[12.154962] (image_geometry) StdoutLine: {'line': b'[ 46%] \x1b[32m\x1b[1mLinking CXX shared library libimage_geometry.so\x1b[0m\n'}
+[12.236795] (-) TimerEvent: {}
+[12.338924] (-) TimerEvent: {}
+[12.439378] (-) TimerEvent: {}
+[12.541564] (-) TimerEvent: {}
+[12.642105] (-) TimerEvent: {}
+[12.745204] (-) TimerEvent: {}
+[12.845599] (-) TimerEvent: {}
+[12.948356] (-) TimerEvent: {}
+[13.048785] (-) TimerEvent: {}
+[13.149281] (-) TimerEvent: {}
+[13.249679] (-) TimerEvent: {}
+[13.355983] (-) TimerEvent: {}
+[13.358484] (image_geometry) StdoutLine: {'line': b'[ 46%] Built target image_geometry\n'}
+[13.431586] (camera_info_manager_py) StdoutLine: {'line': b'running develop\n'}
+[13.456093] (-) TimerEvent: {}
+[13.556570] (-) TimerEvent: {}
+[13.659086] (-) TimerEvent: {}
+[13.764241] (-) TimerEvent: {}
+[13.864820] (-) TimerEvent: {}
+[13.966844] (-) TimerEvent: {}
+[14.068888] (-) TimerEvent: {}
+[14.169307] (-) TimerEvent: {}
+[14.271992] (-) TimerEvent: {}
+[14.381161] (-) TimerEvent: {}
+[14.487217] (-) TimerEvent: {}
+[14.587630] (-) TimerEvent: {}
+[14.690206] (-) TimerEvent: {}
+[14.790591] (-) TimerEvent: {}
+[14.891006] (-) TimerEvent: {}
+[14.995201] (-) TimerEvent: {}
+[15.095589] (-) TimerEvent: {}
+[15.190296] (camera_info_manager_py) StdoutLine: {'line': b'running egg_info\n'}
+[15.195727] (-) TimerEvent: {}
+[15.203859] (camera_info_manager_py) StdoutLine: {'line': b'creating camera_info_manager_py.egg-info\n'}
+[15.296205] (-) TimerEvent: {}
+[15.376587] (camera_info_manager_py) StdoutLine: {'line': b'writing camera_info_manager_py.egg-info/PKG-INFO\n'}
+[15.380568] (camera_info_manager_py) StdoutLine: {'line': b'writing dependency_links to camera_info_manager_py.egg-info/dependency_links.txt\n'}
+[15.380864] (camera_info_manager_py) StdoutLine: {'line': b'writing requirements to camera_info_manager_py.egg-info/requires.txt\n'}
+[15.381054] (camera_info_manager_py) StdoutLine: {'line': b'writing top-level names to camera_info_manager_py.egg-info/top_level.txt\n'}
+[15.381234] (camera_info_manager_py) StdoutLine: {'line': b"writing manifest file 'camera_info_manager_py.egg-info/SOURCES.txt'\n"}
+[15.400211] (-) TimerEvent: {}
+[15.500663] (-) TimerEvent: {}
+[15.598070] (camera_info_manager_py) StdoutLine: {'line': b"reading manifest file 'camera_info_manager_py.egg-info/SOURCES.txt'\n"}
+[15.599879] (camera_info_manager_py) StdoutLine: {'line': b"writing manifest file 'camera_info_manager_py.egg-info/SOURCES.txt'\n"}
+[15.600752] (-) TimerEvent: {}
+[15.682554] (camera_info_manager_py) StdoutLine: {'line': b'running build_ext\n'}
+[15.682834] (camera_info_manager_py) StdoutLine: {'line': b'Creating /home/shivam/my_project/mobot/install/camera_info_manager_py/lib/python3.12/site-packages/camera-info-manager-py.egg-link (link to .)\n'}
+[15.687403] (camera_info_manager_py) StdoutLine: {'line': b'\n'}
+[15.687682] (camera_info_manager_py) StdoutLine: {'line': b'Installed /home/shivam/my_project/mobot/build/camera_info_manager_py\n'}
+[15.687858] (camera_info_manager_py) StdoutLine: {'line': b'running symlink_data\n'}
+[15.688024] (camera_info_manager_py) StdoutLine: {'line': b'creating /home/shivam/my_project/mobot/install/camera_info_manager_py/share/ament_index\n'}
+[15.694231] (camera_info_manager_py) StdoutLine: {'line': b'creating /home/shivam/my_project/mobot/install/camera_info_manager_py/share/ament_index/resource_index\n'}
+[15.694544] (camera_info_manager_py) StdoutLine: {'line': b'creating /home/shivam/my_project/mobot/install/camera_info_manager_py/share/ament_index/resource_index/packages\n'}
+[15.694706] (camera_info_manager_py) StdoutLine: {'line': b'symbolically linking /home/shivam/my_project/mobot/build/camera_info_manager_py/resource/camera_info_manager_py -> /home/shivam/my_project/mobot/install/camera_info_manager_py/share/ament_index/resource_index/packages\n'}
+[15.694852] (camera_info_manager_py) StdoutLine: {'line': b'symbolically linking /home/shivam/my_project/mobot/build/camera_info_manager_py/package.xml -> /home/shivam/my_project/mobot/install/camera_info_manager_py/share/camera_info_manager_py\n'}
+[15.704205] (-) TimerEvent: {}
+[15.804610] (-) TimerEvent: {}
+[15.908234] (-) TimerEvent: {}
+[15.953667] (camera_info_manager_py) CommandEnded: {'returncode': 0}
+[15.987238] (camera_info_manager_py) JobEnded: {'identifier': 'camera_info_manager_py', 'rc': 0}
+[16.008326] (-) TimerEvent: {}
+[16.108683] (-) TimerEvent: {}
+[16.209216] (-) TimerEvent: {}
+[16.312889] (-) TimerEvent: {}
+[16.416086] (-) TimerEvent: {}
+[16.516652] (-) TimerEvent: {}
+[16.610861] (cv_bridge) StdoutLine: {'line': b'[ 38%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[16.619217] (-) TimerEvent: {}
+[16.726246] (-) TimerEvent: {}
+[16.828220] (-) TimerEvent: {}
+[16.905238] (cv_bridge) StdoutLine: {'line': b'[ 38%] Built target gtest\n'}
+[16.928331] (-) TimerEvent: {}
+[17.030231] (-) TimerEvent: {}
+[17.132195] (-) TimerEvent: {}
+[17.232585] (-) TimerEvent: {}
+[17.332993] (-) TimerEvent: {}
+[17.439201] (-) TimerEvent: {}
+[17.439607] (vision_msgs) StdoutLine: {'line': b'[  1%] Built target vision_msgs__cpp\n'}
+[17.537049] (image_transport) StdoutLine: {'line': b'[ 37%] \x1b[32m\x1b[1mLinking CXX executable republish\x1b[0m\n'}
+[17.543214] (-) TimerEvent: {}
+[17.643573] (-) TimerEvent: {}
+[17.743965] (-) TimerEvent: {}
+[17.846080] (-) TimerEvent: {}
+[17.952759] (-) TimerEvent: {}
+[18.067220] (-) TimerEvent: {}
+[18.167659] (-) TimerEvent: {}
+[18.274409] (-) TimerEvent: {}
+[18.349122] (image_transport) StdoutLine: {'line': b'[ 37%] Built target republish\n'}
+[18.374540] (-) TimerEvent: {}
+[18.474933] (-) TimerEvent: {}
+[18.576209] (-) TimerEvent: {}
+[18.685849] (-) TimerEvent: {}
+[18.792555] (-) TimerEvent: {}
+[18.893226] (-) TimerEvent: {}
+[19.004290] (-) TimerEvent: {}
+[19.026352] (camera_calibration_parsers) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library libcamera_calibration_parsers.so\x1b[0m\n'}
+[19.108212] (-) TimerEvent: {}
+[19.208675] (-) TimerEvent: {}
+[19.309199] (-) TimerEvent: {}
+[19.409596] (-) TimerEvent: {}
+[19.511313] (-) TimerEvent: {}
+[19.611698] (-) TimerEvent: {}
+[19.713142] (-) TimerEvent: {}
+[19.738827] (vision_msgs) StdoutLine: {'line': b'[  1%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box2_d__functions.c.o\x1b[0m\n'}
+[19.739281] (vision_msgs) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box2_d__description.c.o\x1b[0m\n'}
+[19.742220] (camera_calibration_parsers) StdoutLine: {'line': b'[ 53%] Built target camera_calibration_parsers\n'}
+[19.743569] (vision_msgs) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box2_d__type_support.c.o\x1b[0m\n'}
+[19.743993] (vision_msgs) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box2_d_array__functions.c.o\x1b[0m\n'}
+[19.746616] (vision_msgs) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box2_d_array__description.c.o\x1b[0m\n'}
+[19.756448] (camera_calibration_parsers) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[19.813227] (-) TimerEvent: {}
+[19.832313] (camera_calibration_parsers) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/convert.dir/src/convert.cpp.o\x1b[0m\n'}
+[19.892277] (vision_msgs) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box3_d__description.c.o\x1b[0m\n'}
+[19.913335] (-) TimerEvent: {}
+[19.919454] (vision_msgs) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box3_d__type_support.c.o\x1b[0m\n'}
+[19.925292] (vision_msgs) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box3_d__functions.c.o\x1b[0m\n'}
+[19.926111] (vision_msgs) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box2_d_array__type_support.c.o\x1b[0m\n'}
+[19.927695] (camera_calibration_parsers) StdoutLine: {'line': b'[ 66%] Built target gtest\n'}
+[19.951955] (vision_msgs) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box3_d_array__functions.c.o\x1b[0m\n'}
+[20.013476] (-) TimerEvent: {}
+[20.049220] (camera_calibration_parsers) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/camera_calibration_parsers-parse_yml.dir/test/test_parse_yml.cpp.o\x1b[0m\n'}
+[20.049576] (camera_calibration_parsers) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/camera_calibration_parsers-parse_ini.dir/test/test_parse_ini.cpp.o\x1b[0m\n'}
+[20.056219] (vision_msgs) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box3_d_array__type_support.c.o\x1b[0m\n'}
+[20.071921] (vision_msgs) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/classification__description.c.o\x1b[0m\n'}
+[20.087248] (vision_msgs) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/classification__functions.c.o\x1b[0m\n'}
+[20.113590] (-) TimerEvent: {}
+[20.140275] (vision_msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/classification__type_support.c.o\x1b[0m\n'}
+[20.213702] (-) TimerEvent: {}
+[20.262207] (vision_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection2_d_array__type_support.c.o\x1b[0m\n'}
+[20.274725] (vision_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection2_d__description.c.o\x1b[0m\n'}
+[20.303240] (vision_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection2_d__functions.c.o\x1b[0m\n'}
+[20.313823] (-) TimerEvent: {}
+[20.406270] (vision_msgs) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection2_d__type_support.c.o\x1b[0m\n'}
+[20.414618] (-) TimerEvent: {}
+[20.499804] (vision_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection3_d_array__description.c.o\x1b[0m\n'}
+[20.514753] (-) TimerEvent: {}
+[20.519781] (vision_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection3_d_array__functions.c.o\x1b[0m\n'}
+[20.551766] (vision_msgs) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection3_d_array__type_support.c.o\x1b[0m\n'}
+[20.617237] (-) TimerEvent: {}
+[20.695860] (vision_msgs) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection3_d__description.c.o\x1b[0m\n'}
+[20.718219] (vision_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection3_d__functions.c.o\x1b[0m\n'}
+[20.718546] (-) TimerEvent: {}
+[20.749631] (vision_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection3_d__type_support.c.o\x1b[0m\n'}
+[20.818685] (-) TimerEvent: {}
+[20.843971] (vision_msgs) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/label_info__description.c.o\x1b[0m\n'}
+[20.857113] (vision_msgs) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/label_info__functions.c.o\x1b[0m\n'}
+[20.918800] (-) TimerEvent: {}
+[20.987191] (vision_msgs) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/label_info__type_support.c.o\x1b[0m\n'}
+[21.000314] (vision_msgs) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/object_hypothesis__description.c.o\x1b[0m\n'}
+[21.018917] (-) TimerEvent: {}
+[21.021676] (vision_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/object_hypothesis__functions.c.o\x1b[0m\n'}
+[21.116307] (vision_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/object_hypothesis__type_support.c.o\x1b[0m\n'}
+[21.118319] (vision_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/object_hypothesis_with_pose__description.c.o\x1b[0m\n'}
+[21.119016] (-) TimerEvent: {}
+[21.219465] (-) TimerEvent: {}
+[21.253932] (vision_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/object_hypothesis_with_pose__functions.c.o\x1b[0m\n'}
+[21.259919] (vision_msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection2_d_array__functions.c.o\x1b[0m\n'}
+[21.260511] (vision_msgs) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[21.308727] (vision_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/vision_class__description.c.o\x1b[0m\n'}
+[21.322274] (-) TimerEvent: {}
+[21.422716] (-) TimerEvent: {}
+[21.456366] (vision_msgs) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/vision_class__functions.c.o\x1b[0m\n'}
+[21.474492] (vision_msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/vision_class__type_support.c.o\x1b[0m\n'}
+[21.522836] (-) TimerEvent: {}
+[21.561851] (vision_msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/point2_d__description.c.o\x1b[0m\n'}
+[21.596875] (vision_msgs) StdoutLine: {'line': b'[ 21%] Built target gtest\n'}
+[21.600345] (vision_msgs) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/point2_d__functions.c.o\x1b[0m\n'}
+[21.622981] (-) TimerEvent: {}
+[21.681574] (vision_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/pose2_d__description.c.o\x1b[0m\n'}
+[21.700289] (vision_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/pose2_d__functions.c.o\x1b[0m\n'}
+[21.723117] (-) TimerEvent: {}
+[21.738317] (image_transport) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[21.771614] (vision_msgs) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/pose2_d__type_support.c.o\x1b[0m\n'}
+[21.823219] (-) TimerEvent: {}
+[21.851246] (vision_msgs) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/vision_info__description.c.o\x1b[0m\n'}
+[21.856208] (vision_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/vision_info__functions.c.o\x1b[0m\n'}
+[21.896384] (vision_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/vision_info__type_support.c.o\x1b[0m\n'}
+[21.928242] (-) TimerEvent: {}
+[21.953711] (image_transport) StdoutLine: {'line': b'[ 40%] Built target gtest\n'}
+[21.972744] (vision_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/point2_d__type_support.c.o\x1b[0m\n'}
+[21.988733] (vision_msgs) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/object_hypothesis_with_pose__type_support.c.o\x1b[0m\n'}
+[22.030235] (-) TimerEvent: {}
+[22.057818] (vision_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/detection2_d_array__description.c.o\x1b[0m\n'}
+[22.066502] (vision_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding C object CMakeFiles/vision_msgs__rosidl_generator_c.dir/rosidl_generator_c/vision_msgs/msg/detail/bounding_box3_d_array__description.c.o\x1b[0m\n'}
+[22.131211] (-) TimerEvent: {}
+[22.165146] (vision_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32m\x1b[1mLinking C shared library libvision_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[22.231374] (-) TimerEvent: {}
+[22.280051] (vision_msgs) StdoutLine: {'line': b'[ 28%] Built target vision_msgs__rosidl_generator_c\n'}
+[22.301926] (vision_msgs) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[22.302446] (vision_msgs) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[22.332238] (-) TimerEvent: {}
+[22.435400] (-) TimerEvent: {}
+[22.470288] (cv_bridge) StdoutLine: {'line': b'[ 44%] \x1b[32m\x1b[1mLinking CXX shared library libcv_bridge.so\x1b[0m\n'}
+[22.531450] (camera_calibration_parsers) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking CXX executable convert\x1b[0m\n'}
+[22.535502] (-) TimerEvent: {}
+[22.635952] (-) TimerEvent: {}
+[22.739367] (-) TimerEvent: {}
+[22.841613] (-) TimerEvent: {}
+[22.928442] (camera_calibration_parsers) StdoutLine: {'line': b'[ 86%] Built target convert\n'}
+[22.941777] (-) TimerEvent: {}
+[22.995541] (cv_bridge) StdoutLine: {'line': b'[ 44%] Built target cv_bridge\n'}
+[23.037590] (cv_bridge) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o\x1b[0m\n'}
+[23.041890] (-) TimerEvent: {}
+[23.045766] (cv_bridge) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o\x1b[0m\n'}
+[23.046585] (cv_bridge) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o\x1b[0m\n'}
+[23.050754] (cv_bridge) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module_opencv4.cpp.o\x1b[0m\n'}
+[23.096925] (image_geometry) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[23.144190] (-) TimerEvent: {}
+[23.231862] (image_geometry) StdoutLine: {'line': b'[ 53%] Built target gtest\n'}
+[23.244382] (-) TimerEvent: {}
+[23.304377] (image_geometry) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object test/CMakeFiles/image_geometry-utest.dir/utest.cpp.o\x1b[0m\n'}
+[23.318060] (image_geometry) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object test/CMakeFiles/image_geometry-utest-equi.dir/utest_equi.cpp.o\x1b[0m\n'}
+[23.344441] (-) TimerEvent: {}
+[23.448362] (-) TimerEvent: {}
+[23.548733] (-) TimerEvent: {}
+[23.649126] (-) TimerEvent: {}
+[23.751049] (-) TimerEvent: {}
+[23.853215] (-) TimerEvent: {}
+[23.954256] (-) TimerEvent: {}
+[24.058203] (-) TimerEvent: {}
+[24.127010] (camera_calibration_parsers) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking CXX executable camera_calibration_parsers-parse_ini\x1b[0m\n'}
+[24.144996] (camera_calibration_parsers) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable camera_calibration_parsers-parse_yml\x1b[0m\n'}
+[24.158303] (-) TimerEvent: {}
+[24.261222] (-) TimerEvent: {}
+[24.361997] (-) TimerEvent: {}
+[24.464674] (-) TimerEvent: {}
+[24.523698] (vision_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[24.525027] (vision_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[24.526067] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/rosidl_typesupport_fastrtps_c/rosidl_typesupport_fastrtps_c", line 33, in <module>\n'}
+[24.528821] (vision_msgs) StderrLine: {'line': b'    sys.exit(main())\n'}
+[24.529031] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/rosidl_typesupport_fastrtps_cpp/rosidl_typesupport_fastrtps_cpp", line 23, in <module>\n'}
+[24.530912] (vision_msgs) StderrLine: {'line': b'             ^^^^^^\n'}
+[24.531081] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/rosidl_typesupport_fastrtps_c/rosidl_typesupport_fastrtps_c", line 29, in main\n'}
+[24.531256] (vision_msgs) StderrLine: {'line': b'    generate_typesupport_fastrtps_c(args.generator_arguments_file)\n'}
+[24.531419] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_typesupport_fastrtps_c/__init__.py", line 24, in generate_typesupport_fastrtps_c\n'}
+[24.531583] (vision_msgs) StderrLine: {'line': b'    return generate_files(generator_arguments_file, mapping)\n'}
+[24.531748] (vision_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.531903] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 117, in generate_files\n'}
+[24.532055] (vision_msgs) StderrLine: {'line': b'    expand_template(\n'}
+[24.536101] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 193, in expand_template\n'}
+[24.536567] (vision_msgs) StderrLine: {'line': b"gmake[2]: *** Deleting file 'rosidl_typesupport_fastrtps_cpp/vision_msgs/msg/detail/dds_fastrtps/bounding_box2_d__type_support.cpp'\n"}
+[24.545245] (vision_msgs) StderrLine: {'line': b'    interpreter.string(template_content, template_path, locals=data)\n'}
+[24.550008] (vision_msgs) StderrLine: {'line': b"gmake[2]: *** Deleting file 'rosidl_typesupport_fastrtps_c/vision_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_c.h'\n"}
+[24.551907] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2391, in string\n'}
+[24.552677] (image_transport) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/image_transport.dir/build.make:146: CMakeFiles/image_transport.dir/src/camera_subscriber.cpp.o] Interrupt\n'}
+[24.553532] (image_transport) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:179: CMakeFiles/image_transport.dir/all] Interrupt\n'}
+[24.553802] (vision_msgs) StderrLine: {'line': b'    sys.exit(main())\n'}
+[24.554312] (image_transport) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[24.554934] (camera_calibration_parsers) StderrLine: {'line': b"gmake[2]: *** Deleting file 'camera_calibration_parsers-parse_yml'\n"}
+[24.555492] (camera_calibration_parsers) StderrLine: {'line': b"gmake[2]: *** Deleting file 'camera_calibration_parsers-parse_ini'\n"}
+[24.555694] (vision_msgs) StderrLine: {'line': b'             ^^^^^^\n'}
+[24.555857] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/rosidl_typesupport_fastrtps_cpp/rosidl_typesupport_fastrtps_cpp", line 19, in main\n'}
+[24.556030] (vision_msgs) StderrLine: {'line': b'    generate_cpp(args.generator_arguments_file)\n'}
+[24.556282] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_typesupport_fastrtps_cpp/__init__.py", line 24, in generate_cpp\n'}
+[24.556817] (vision_msgs) StderrLine: {'line': b'    return generate_files(generator_arguments_file, mapping)\n'}
+[24.557215] (vision_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.557544] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 102, in generate_files\n'}
+[24.558018] (vision_msgs) StderrLine: {'line': b'    idl_file = parse_idl_file(locator)\n'}
+[24.558243] (vision_msgs) StderrLine: {'line': b'               ^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.558700] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 64, in parse_idl_file\n'}
+[24.559234] (vision_msgs) StderrLine: {'line': b'    content = parse_idl_string(string, png_file=png_file)\n'}
+[24.559483] (vision_msgs) StderrLine: {'line': b'              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.559872] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 72, in parse_idl_string\n'}
+[24.560066] (vision_msgs) StderrLine: {'line': b'    tree = get_ast_from_idl_string(idl_string)\n'}
+[24.560210] (vision_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.560432] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 89, in get_ast_from_idl_string\n'}
+[24.560730] (vision_msgs) StderrLine: {'line': b'    return _parser.parse(idl_string)\n'}
+[24.560947] (vision_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.561722] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/lark.py", line 658, in parse\n'}
+[24.562135] (cv_bridge) StderrLine: {'line': b'gmake[2]: *** [test/CMakeFiles/cv_bridge-utest.dir/build.make:90: test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o] Interrupt\n'}
+[24.562428] (cv_bridge) StderrLine: {'line': b'gmake[2]: *** [test/CMakeFiles/cv_bridge-utest.dir/build.make:76: test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o] Interrupt\n'}
+[24.562597] (cv_bridge) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:299: test/CMakeFiles/cv_bridge-utest.dir/all] Interrupt\n'}
+[24.562730] (cv_bridge) StderrLine: {'line': b'gmake[2]: *** [src/CMakeFiles/cv_bridge_boost.dir/build.make:76: src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o] Interrupt\n'}
+[24.562868] (image_geometry) StderrLine: {'line': b'gmake[2]: *** [test/CMakeFiles/image_geometry-utest.dir/build.make:76: test/CMakeFiles/image_geometry-utest.dir/utest.cpp.o] Interrupt\n'}
+[24.563028] (image_geometry) StderrLine: {'line': b'gmake[2]: *** [test/CMakeFiles/image_geometry-utest-equi.dir/build.make:76: test/CMakeFiles/image_geometry-utest-equi.dir/utest_equi.cpp.o] Interrupt\n'}
+[24.563191] (image_geometry) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:259: test/CMakeFiles/image_geometry-utest.dir/all] Interrupt\n'}
+[24.563338] (image_geometry) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:287: test/CMakeFiles/image_geometry-utest-equi.dir/all] Interrupt\n'}
+[24.563484] (image_geometry) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[24.563613] (camera_calibration_parsers) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/camera_calibration_parsers-parse_ini.dir/build.make:145: camera_calibration_parsers-parse_ini] Interrupt\n'}
+[24.563759] (cv_bridge) StderrLine: {'line': b'gmake[2]: *** [src/CMakeFiles/cv_bridge_boost.dir/build.make:90: src/CMakeFiles/cv_bridge_boost.dir/module_opencv4.cpp.o] Interrupt\n'}
+[24.563904] (cv_bridge) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:271: src/CMakeFiles/cv_bridge_boost.dir/all] Interrupt\n'}
+[24.564032] (cv_bridge) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[24.564173] (vision_msgs) StderrLine: {'line': b'    self.safe(scanner, True, locals)\n'}
+[24.564333] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe\n'}
+[24.564464] (vision_msgs) StderrLine: {'line': b'    return self.parser.parse(text, start=start, on_error=on_error)\n'}
+[24.564590] (vision_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.564716] (-) TimerEvent: {}
+[24.564879] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 104, in parse\n'}
+[24.565022] (vision_msgs) StderrLine: {'line': b'    self.parse(scanner, locals)\n'}
+[24.565170] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse\n'}
+[24.565294] (vision_msgs) StderrLine: {'line': b'    return self.parser.parse(stream, chosen_start, **kw)\n'}
+[24.565426] (vision_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.565554] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 279, in parse\n'}
+[24.565717] (image_geometry) CommandEnded: {'returncode': -2}
+[24.566209] (camera_calibration_parsers) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/camera_calibration_parsers-parse_yml.dir/build.make:145: camera_calibration_parsers-parse_yml] Interrupt\n'}
+[24.566384] (camera_calibration_parsers) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:245: CMakeFiles/camera_calibration_parsers-parse_yml.dir/all] Interrupt\n'}
+[24.566532] (camera_calibration_parsers) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:217: CMakeFiles/camera_calibration_parsers-parse_ini.dir/all] Interrupt\n'}
+[24.566685] (camera_calibration_parsers) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[24.566849] (vision_msgs) StderrLine: {'line': b'    to_scan = self._parse(lexer, columns, to_scan, start_symbol)\n'}
+[24.566996] (vision_msgs) StderrLine: {'line': b'              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[24.567156] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 150, in _parse\n'}
+[24.567304] (vision_msgs) StderrLine: {'line': b'    token.run(self, locals)\n'}
+[24.567443] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1547, in run\n'}
+[24.567581] (vision_msgs) StderrLine: {'line': b'    self.predict_and_complete(i, to_scan, columns, transitives)\n'}
+[24.567737] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 166, in predict_and_complete\n'}
+[24.567883] (vision_msgs) StderrLine: {'line': b'    to_scan.add(new_item)\n'}
+[24.568053] (vision_msgs) StderrLine: {'line': b'    self.subrun(info[0][1], interpreter, locals)\n'}
+[24.568400] (vision_msgs) StderrLine: {'line': b'KeyboardInterrupt\n'}
+[24.568594] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1631, in subrun\n'}
+[24.568759] (vision_msgs) StderrLine: {'line': b'    token.run(interpreter, locals)\n'}
+[24.568991] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1425, in run\n'}
+[24.569367] (vision_msgs) StderrLine: {'line': b'    interpreter.execute(self.code, locals)\n'}
+[24.569817] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2596, in execute\n'}
+[24.570112] (vision_msgs) StderrLine: {'line': b'    _exec(statements, self.globals, locals)\n'}
+[24.570534] (vision_msgs) StderrLine: {'line': b'  File "<string>", line 2, in <module>\n'}
+[24.570747] (vision_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 245, in _expand_template\n'}
+[24.570973] (vision_msgs) StderrLine: {'line': b'    interpreter.string(content, template_path, locals=kwargs)\n'}
+[24.571259] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2391, in string\n'}
+[24.571522] (vision_msgs) StderrLine: {'line': b'    self.safe(scanner, True, locals)\n'}
+[24.571812] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe\n'}
+[24.572073] (vision_msgs) StderrLine: {'line': b'    self.parse(scanner, locals)\n'}
+[24.572347] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse\n'}
+[24.572547] (vision_msgs) StderrLine: {'line': b'    token.run(self, locals)\n'}
+[24.572772] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1107, in run\n'}
+[24.573219] (vision_msgs) StderrLine: {'line': b'    interpreter.write(self.data)\n'}
+[24.573643] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2172, in write\n'}
+[24.574092] (vision_msgs) StderrLine: {'line': b'    self.stream().write(data)\n'}
+[24.574582] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 536, in write\n'}
+[24.575011] (vision_msgs) StderrLine: {'line': b'    def write(self, data):\n'}
+[24.575547] (vision_msgs) StderrLine: {'line': b'\n'}
+[24.575862] (vision_msgs) StderrLine: {'line': b'KeyboardInterrupt\n'}
+[24.576321] (image_geometry) JobEnded: {'identifier': 'image_geometry', 'rc': 'SIGINT'}
+[24.578700] (cv_bridge) JobEnded: {'identifier': 'cv_bridge', 'rc': 'SIGINT'}
+[24.580723] (camera_calibration_parsers) JobEnded: {'identifier': 'camera_calibration_parsers', 'rc': 'SIGINT'}
+[24.582919] (vision_msgs) StderrLine: {'line': b'Exception ignored in: <function Interpreter.__del__ at 0x7daf3c903380>\n'}
+[24.583273] (vision_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[24.583491] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2094, in __del__\n'}
+[24.583689] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2157, in shutdown\n'}
+[24.583827] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2647, in finalize\n'}
+[24.583964] (vision_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2200, in push\n'}
+[24.584099] (vision_msgs) StderrLine: {'line': b"AttributeError: '_io.TextIOWrapper' object has no attribute 'push'\n"}
+[24.596444] (vision_msgs) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/vision_msgs__rosidl_typesupport_fastrtps_cpp.dir/build.make:162: rosidl_typesupport_fastrtps_cpp/vision_msgs/msg/detail/dds_fastrtps/bounding_box2_d__type_support.cpp] Interrupt\n'}
+[24.596726] (vision_msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:359: CMakeFiles/vision_msgs__rosidl_typesupport_fastrtps_cpp.dir/all] Interrupt\n'}
+[24.597850] (vision_msgs) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/vision_msgs__rosidl_typesupport_fastrtps_c.dir/build.make:162: rosidl_typesupport_fastrtps_c/vision_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_c.h] Interrupt\n'}
+[24.598235] (vision_msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:306: CMakeFiles/vision_msgs__rosidl_typesupport_fastrtps_c.dir/all] Interrupt\n'}
+[24.598870] (vision_msgs) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Interrupt\n'}
+[24.605987] (image_transport) JobEnded: {'identifier': 'image_transport', 'rc': 'SIGINT'}
+[24.607534] (vision_msgs) JobEnded: {'identifier': 'vision_msgs', 'rc': 'SIGINT'}
+[24.617990] (camera_info_manager) JobSkipped: {'identifier': 'camera_info_manager'}
+[24.618074] (opencv_tests) JobSkipped: {'identifier': 'opencv_tests'}
+[24.618200] (vision_msgs_rviz_plugins) JobSkipped: {'identifier': 'vision_msgs_rviz_plugins'}
+[24.618237] (vision_opencv) JobSkipped: {'identifier': 'vision_opencv'}
+[24.618380] (image_common) JobSkipped: {'identifier': 'image_common'}
+[24.618447] (-) EventReactorShutdown: {}

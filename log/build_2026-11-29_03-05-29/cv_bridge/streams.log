@@ -1,0 +1,69 @@
+[0.054s] Invoking command in '/home/shivam/my_project/mobot/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shivam/my_project/mobot/build/cv_bridge -- -j8 -l8
+[0.941s] [ 11%] Built target gtest_main
+[0.949s] [ 33%] Built target cv_bridge
+[0.949s] [ 44%] Built target gtest
+[0.949s] [ 44%] Built target ament_cmake_python_symlink_cv_bridge
+[0.949s] [ 50%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module_opencv4.cpp.o[0m
+[0.949s] [ 55%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o[0m
+[0.949s] [ 61%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o[0m
+[0.950s] [ 66%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest.cpp.o[0m
+[0.950s] [ 72%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o[0m
+[0.950s] [ 77%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/utest2.cpp.o[0m
+[0.950s] [ 83%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_rgb_colors.cpp.o[0m
+[2.306s] running egg_info
+[2.524s] writing cv_bridge.egg-info/PKG-INFO
+[2.524s] writing dependency_links to cv_bridge.egg-info/dependency_links.txt
+[2.524s] writing top-level names to cv_bridge.egg-info/top_level.txt
+[3.355s] reading manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[3.356s] writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[3.636s] [ 83%] Built target ament_cmake_python_build_cv_bridge_egg
+[17.206s] [ 88%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_dynamic_scaling.cpp.o[0m
+[20.059s] [ 94%] [32m[1mLinking CXX shared module boost/cv_bridge_boost.so[0m
+[20.402s] [ 94%] Built target cv_bridge_boost
+[22.897s] [100%] [32m[1mLinking CXX executable cv_bridge-utest[0m
+[24.642s] [100%] Built target cv_bridge-utest
+[24.670s] Invoked command in '/home/shivam/my_project/mobot/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shivam/my_project/mobot/build/cv_bridge -- -j8 -l8
+[24.672s] Invoking command in '/home/shivam/my_project/mobot/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shivam/my_project/mobot/build/cv_bridge
+[24.685s] -- Install configuration: ""
+[24.686s] -- Execute custom install script
+[24.686s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/pythonpath.sh
+[24.699s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/pythonpath.dsv
+[24.715s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/PKG-INFO
+[24.727s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/SOURCES.txt
+[24.739s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/dependency_links.txt
+[24.751s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge-4.1.0-py3.12.egg-info/top_level.txt
+[24.763s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/__init__.py
+[24.774s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/core.py
+[24.786s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/cv_bridge_export.h
+[24.804s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/boost//cv_bridge_boost.so
+[24.821s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/cv_bridge.hpp
+[24.833s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/cv_mat_sensor_msgs_image_type_adapter.hpp
+[24.845s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/rgb_colors.hpp
+[24.856s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/visibility_control.h
+[24.868s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/include/cv_bridge/cv_bridge/visibility_control.hpp
+[24.880s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/lib/libcv_bridge.so
+[24.893s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/ament_index/resource_index/package_run_dependencies/cv_bridge
+[24.906s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/ament_index/resource_index/parent_prefix_path/cv_bridge
+[24.920s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.sh
+[24.934s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/ament_prefix_path.dsv
+[24.946s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/path.sh
+[24.958s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/environment/path.dsv
+[24.969s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.bash
+[24.981s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.sh
+[24.993s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.zsh
+[25.005s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/local_setup.dsv
+[25.018s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/package.dsv
+[25.031s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/ament_index/resource_index/packages/cv_bridge
+[25.043s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/cv_bridge-extras.cmake
+[25.056s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_dependencies-extras.cmake
+[25.068s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/ament_cmake_export_targets-extras.cmake
+[25.080s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig.cmake
+[25.091s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/cv_bridgeConfig-version.cmake
+[25.102s] -- Symlinking: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/package.xml
+[25.164s] Listing '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge'...
+[25.165s] Compiling '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/__init__.py'...
+[25.165s] Listing '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/boost'...
+[25.165s] Compiling '/home/shivam/my_project/mobot/install/cv_bridge/lib/python3.12/site-packages/cv_bridge/core.py'...
+[25.173s] -- Installing: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport.cmake
+[25.174s] -- Installing: /home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport-noconfig.cmake
+[25.177s] Invoked command in '/home/shivam/my_project/mobot/build/cv_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shivam/my_project/mobot/build/cv_bridge

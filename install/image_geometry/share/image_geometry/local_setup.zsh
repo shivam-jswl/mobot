@@ -1,0 +1,1 @@
+/home/shivam/my_project/mobot/build/image_geometry/ament_cmake_environment_hooks/local_setup.zsh

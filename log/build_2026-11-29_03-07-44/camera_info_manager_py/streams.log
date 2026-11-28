@@ -1,0 +1,15 @@
+[2.432s] Invoking command in '/home/shivam/my_project/mobot/build/camera_info_manager_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/shivam/my_project/mobot/build/camera_info_manager_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shivam/my_project/mobot/install/camera_info_manager_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/shivam/my_project/mobot/build/camera_info_manager_py/build --no-deps symlink_data
+[3.269s] running develop
+[3.896s] running egg_info
+[3.955s] writing camera_info_manager_py.egg-info/PKG-INFO
+[3.956s] writing dependency_links to camera_info_manager_py.egg-info/dependency_links.txt
+[3.956s] writing requirements to camera_info_manager_py.egg-info/requires.txt
+[3.956s] writing top-level names to camera_info_manager_py.egg-info/top_level.txt
+[4.074s] reading manifest file 'camera_info_manager_py.egg-info/SOURCES.txt'
+[4.075s] writing manifest file 'camera_info_manager_py.egg-info/SOURCES.txt'
+[4.135s] running build_ext
+[4.136s] Creating /home/shivam/my_project/mobot/install/camera_info_manager_py/lib/python3.12/site-packages/camera-info-manager-py.egg-link (link to .)
+[4.139s] 
+[4.139s] Installed /home/shivam/my_project/mobot/build/camera_info_manager_py
+[4.139s] running symlink_data
+[4.234s] Invoked command in '/home/shivam/my_project/mobot/build/camera_info_manager_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/shivam/my_project/mobot/build/camera_info_manager_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shivam/my_project/mobot/install/camera_info_manager_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/shivam/my_project/mobot/build/camera_info_manager_py/build --no-deps symlink_data

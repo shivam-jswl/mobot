@@ -1,0 +1,61 @@
+[0.052s] Invoking command in '/home/shivam/my_project/mobot/build/image_geometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shivam/my_project/mobot/build/image_geometry -- -j8 -l8
+[0.944s] [ 23%] Built target image_geometry
+[0.944s] [ 23%] Built target ament_cmake_python_symlink_image_geometry
+[0.944s] [ 38%] Built target gtest_main
+[0.944s] [ 53%] Built target gtest
+[0.944s] [ 61%] [32mBuilding CXX object test/CMakeFiles/image_geometry-utest-stereo.dir/utest_stereo.cpp.o[0m
+[0.944s] [ 69%] [32mBuilding CXX object test/CMakeFiles/image_geometry-utest-equi.dir/utest_equi.cpp.o[0m
+[0.945s] [ 76%] [32mBuilding CXX object test/CMakeFiles/image_geometry-utest.dir/utest.cpp.o[0m
+[2.265s] running egg_info
+[2.500s] writing image_geometry.egg-info/PKG-INFO
+[2.504s] writing dependency_links to image_geometry.egg-info/dependency_links.txt
+[2.504s] writing top-level names to image_geometry.egg-info/top_level.txt
+[3.304s] reading manifest file 'image_geometry.egg-info/SOURCES.txt'
+[3.306s] writing manifest file 'image_geometry.egg-info/SOURCES.txt'
+[3.558s] [ 76%] Built target ament_cmake_python_build_image_geometry_egg
+[9.001s] [ 84%] [32m[1mLinking CXX executable image_geometry-utest-stereo[0m
+[9.666s] [ 92%] [32m[1mLinking CXX executable image_geometry-utest[0m
+[10.540s] [100%] [32m[1mLinking CXX executable image_geometry-utest-equi[0m
+[10.714s] [100%] Built target image_geometry-utest-stereo
+[11.335s] [100%] Built target image_geometry-utest
+[11.619s] [100%] Built target image_geometry-utest-equi
+[11.673s] Invoked command in '/home/shivam/my_project/mobot/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shivam/my_project/mobot/build/image_geometry -- -j8 -l8
+[11.674s] Invoking command in '/home/shivam/my_project/mobot/build/image_geometry': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shivam/my_project/mobot/build/image_geometry
+[11.706s] -- Install configuration: ""
+[11.707s] -- Execute custom install script
+[11.711s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/environment/pythonpath.sh
+[11.749s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/environment/pythonpath.dsv
+[11.788s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry-4.1.0-py3.12.egg-info/PKG-INFO
+[11.822s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry-4.1.0-py3.12.egg-info/SOURCES.txt
+[11.864s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry-4.1.0-py3.12.egg-info/dependency_links.txt
+[11.903s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry-4.1.0-py3.12.egg-info/top_level.txt
+[11.943s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry/__init__.py
+[11.971s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry/cameramodels.py
+[12.012s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/include/image_geometry/image_geometry/pinhole_camera_model.hpp
+[12.064s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/include/image_geometry/image_geometry/stereo_camera_model.hpp
+[12.104s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/include/image_geometry/image_geometry/visibility_control.hpp
+[12.144s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/ament_index/resource_index/package_run_dependencies/image_geometry
+[12.185s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/ament_index/resource_index/parent_prefix_path/image_geometry
+[12.227s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/environment/ament_prefix_path.sh
+[12.267s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/environment/ament_prefix_path.dsv
+[12.288s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/environment/path.sh
+[12.382s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/environment/path.dsv
+[12.437s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/local_setup.bash
+[12.514s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/local_setup.sh
+[12.535s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/local_setup.zsh
+[12.572s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/local_setup.dsv
+[12.605s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/package.dsv
+[12.644s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/ament_index/resource_index/packages/image_geometry
+[12.695s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/cmake/ament_cmake_export_targets-extras.cmake
+[12.733s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/cmake/ament_cmake_export_dependencies-extras.cmake
+[12.771s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/cmake/image_geometryConfig.cmake
+[12.802s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/cmake/image_geometryConfig-version.cmake
+[12.840s] -- Symlinking: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/package.xml
+[13.108s] Listing '/home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry'...
+[13.108s] Compiling '/home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry/__init__.py'...
+[13.108s] Compiling '/home/shivam/my_project/mobot/install/image_geometry/lib/python3.12/site-packages/image_geometry/cameramodels.py'...
+[13.140s] -- Installing: /home/shivam/my_project/mobot/install/image_geometry/lib/libimage_geometry.so
+[13.141s] -- Set non-toolchain portion of runtime path of "/home/shivam/my_project/mobot/install/image_geometry/lib/libimage_geometry.so" to ""
+[13.141s] -- Installing: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/cmake/export_image_geometryExport.cmake
+[13.142s] -- Installing: /home/shivam/my_project/mobot/install/image_geometry/share/image_geometry/cmake/export_image_geometryExport-noconfig.cmake
+[13.147s] Invoked command in '/home/shivam/my_project/mobot/build/image_geometry' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/shivam/my_project/mobot/build/image_geometry

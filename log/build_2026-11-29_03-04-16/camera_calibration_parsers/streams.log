@@ -1,0 +1,41 @@
+[0.059s] Invoking command in '/home/shivam/my_project/mobot/build/camera_calibration_parsers': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/image_common/camera_calibration_parsers -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/camera_calibration_parsers
+[0.538s] -- The C compiler identification is GNU 13.3.0
+[0.540s] -- The CXX compiler identification is GNU 13.3.0
+[0.541s] -- Detecting C compiler ABI info
+[0.623s] -- Detecting C compiler ABI info - done
+[0.644s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.644s] -- Detecting C compile features
+[0.646s] -- Detecting C compile features - done
+[0.665s] -- Detecting CXX compiler ABI info
+[0.871s] -- Detecting CXX compiler ABI info - done
+[0.896s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.896s] -- Detecting CXX compile features
+[0.897s] -- Detecting CXX compile features - done
+[0.903s] -- Found ament_cmake_gen_version_h: 2.5.7 (/opt/ros/jazzy/share/ament_cmake_gen_version_h/cmake)
+[0.915s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.258s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.437s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.500s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.605s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.646s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.686s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.735s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.930s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.933s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.082s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.117s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.159s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.282s] -- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.374s] -- Found yaml_cpp_vendor: 9.0.1 (/opt/ros/jazzy/share/yaml_cpp_vendor/cmake)
+[2.374s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[2.385s] -- Found ament_cmake_cppcheck: 0.17.5 (/opt/ros/jazzy/share/ament_cmake_cppcheck/cmake)
+[2.390s] -- Found ament_cmake_cpplint: 0.17.5 (/opt/ros/jazzy/share/ament_cmake_cpplint/cmake)
+[2.395s] -- Found ament_cmake_lint_cmake: 0.17.5 (/opt/ros/jazzy/share/ament_cmake_lint_cmake/cmake)
+[2.399s] -- Found ament_cmake_uncrustify: 0.17.5 (/opt/ros/jazzy/share/ament_cmake_uncrustify/cmake)
+[2.411s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[2.416s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.543s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.545s] -- Found Threads: TRUE  
+[2.752s] -- Configuring done (2.7s)
+[2.804s] -- Generating done (0.0s)
+[2.824s] -- Build files have been written to: /home/shivam/my_project/mobot/build/camera_calibration_parsers

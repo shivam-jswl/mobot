@@ -1,0 +1,33 @@
+[0.057s] Invoking command in '/home/shivam/my_project/mobot/build/cv_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/shivam/my_project/mobot/build/cv_bridge -- -j8 -l8
+[2.991s] [  5%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[2.995s] [ 11%] [32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/rgb_colors.cpp.o[0m
+[2.995s] [ 16%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[2.995s] [ 22%] [32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/cv_mat_sensor_msgs_image_type_adapter.cpp.o[0m
+[2.995s] [ 22%] Built target ament_cmake_python_symlink_cv_bridge
+[2.996s] [ 27%] [32mBuilding CXX object src/CMakeFiles/cv_bridge.dir/cv_bridge.cpp.o[0m
+[2.996s] running egg_info
+[2.997s] creating cv_bridge.egg-info
+[2.997s] writing cv_bridge.egg-info/PKG-INFO
+[2.997s] writing dependency_links to cv_bridge.egg-info/dependency_links.txt
+[2.997s] writing top-level names to cv_bridge.egg-info/top_level.txt
+[2.997s] writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[3.116s] reading manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[3.129s] writing manifest file 'cv_bridge.egg-info/SOURCES.txt'
+[3.419s] [ 27%] Built target ament_cmake_python_build_cv_bridge_egg
+[6.113s] [ 33%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[6.281s] [ 33%] Built target gtest_main
+[16.594s] [ 38%] [32m[1mLinking CXX static library libgtest.a[0m
+[16.889s] [ 38%] Built target gtest
+[22.454s] [ 44%] [32m[1mLinking CXX shared library libcv_bridge.so[0m
+[22.979s] [ 44%] Built target cv_bridge
+[23.021s] [ 50%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o[0m
+[23.029s] [ 55%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o[0m
+[23.030s] [ 66%] [32mBuilding CXX object test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o[0m
+[23.035s] [ 61%] [32mBuilding CXX object src/CMakeFiles/cv_bridge_boost.dir/module_opencv4.cpp.o[0m
+[24.546s] gmake[2]: *** [test/CMakeFiles/cv_bridge-utest.dir/build.make:90: test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o] Interrupt
+[24.546s] gmake[2]: *** [test/CMakeFiles/cv_bridge-utest.dir/build.make:76: test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o] Interrupt
+[24.546s] gmake[1]: *** [CMakeFiles/Makefile2:299: test/CMakeFiles/cv_bridge-utest.dir/all] Interrupt
+[24.546s] gmake[2]: *** [src/CMakeFiles/cv_bridge_boost.dir/build.make:76: src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o] Interrupt
+[24.547s] gmake[2]: *** [src/CMakeFiles/cv_bridge_boost.dir/build.make:90: src/CMakeFiles/cv_bridge_boost.dir/module_opencv4.cpp.o] Interrupt
+[24.547s] gmake[1]: *** [CMakeFiles/Makefile2:271: src/CMakeFiles/cv_bridge_boost.dir/all] Interrupt
+[24.547s] gmake: *** [Makefile:146: all] Interrupt

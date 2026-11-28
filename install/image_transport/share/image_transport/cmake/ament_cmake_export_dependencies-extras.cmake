@@ -1,0 +1,1 @@
+/home/shivam/my_project/mobot/build/image_transport/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake

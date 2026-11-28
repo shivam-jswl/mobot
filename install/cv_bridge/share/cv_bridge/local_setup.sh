@@ -1,0 +1,1 @@
+/home/shivam/my_project/mobot/build/cv_bridge/ament_cmake_environment_hooks/local_setup.sh

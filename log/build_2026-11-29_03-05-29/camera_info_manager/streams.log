@@ -1,0 +1,72 @@
+[0.052s] Invoking command in '/home/shivam/my_project/mobot/build/camera_info_manager': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/image_common/camera_info_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/camera_info_manager
+[0.268s] -- The C compiler identification is GNU 13.3.0
+[0.474s] -- The CXX compiler identification is GNU 13.3.0
+[0.567s] -- Detecting C compiler ABI info
+[1.038s] -- Detecting C compiler ABI info - done
+[1.091s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.099s] -- Detecting C compile features
+[1.099s] -- Detecting C compile features - done
+[1.160s] -- Detecting CXX compiler ABI info
+[1.896s] -- Detecting CXX compiler ABI info - done
+[1.991s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.992s] -- Detecting CXX compile features
+[1.997s] -- Detecting CXX compile features - done
+[2.019s] -- Found ament_cmake_gen_version_h: 2.5.7 (/opt/ros/jazzy/share/ament_cmake_gen_version_h/cmake)
+[2.032s] -- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.990s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.190s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.290s] -- Found ament_index_cpp: 1.8.4 (/opt/ros/jazzy/share/ament_index_cpp/cmake)
+[3.293s] -- Found camera_calibration_parsers: 5.1.8 (/home/shivam/my_project/mobot/install/camera_calibration_parsers/share/camera_calibration_parsers/cmake)
+[3.470s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.528s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.588s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.695s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.009s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.031s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.538s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[4.611s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[4.671s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.185s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[5.205s] -- Found rclcpp_lifecycle: 28.1.23 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[5.465s] -- Found ament_cmake_cpplint: 0.17.5 (/opt/ros/jazzy/share/ament_cmake_cpplint/cmake)
+[5.481s] -- Found ament_cmake_lint_cmake: 0.17.5 (/opt/ros/jazzy/share/ament_cmake_lint_cmake/cmake)
+[5.488s] -- Found ament_cmake_uncrustify: 0.17.5 (/opt/ros/jazzy/share/ament_cmake_uncrustify/cmake)
+[5.783s] -- Configuring done (5.7s)
+[5.829s] -- Generating done (0.0s)
+[5.844s] -- Build files have been written to: /home/shivam/my_project/mobot/build/camera_info_manager
+[5.870s] Invoked command in '/home/shivam/my_project/mobot/build/camera_info_manager' returned '0': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/image_common/camera_info_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/camera_info_manager
+[5.872s] Invoking command in '/home/shivam/my_project/mobot/build/camera_info_manager': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/shivam/my_project/mobot/build/camera_info_manager -- -j8 -l8
+[5.980s] [ 33%] [34m[1mGenerating camera_info_manager/version.h[0m
+[6.102s] [ 33%] Built target ament_generate_version_header__camera_info_manager
+[6.300s] [ 66%] [32mBuilding CXX object CMakeFiles/camera_info_manager.dir/src/camera_info_manager.cpp.o[0m
+[15.377s] [100%] [32m[1mLinking CXX shared library libcamera_info_manager.so[0m
+[15.967s] [100%] Built target camera_info_manager
+[16.009s] Invoked command in '/home/shivam/my_project/mobot/build/camera_info_manager' returned '0': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/shivam/my_project/mobot/build/camera_info_manager -- -j8 -l8
+[16.009s] Invoking command in '/home/shivam/my_project/mobot/build/camera_info_manager': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/shivam/my_project/mobot/build/camera_info_manager
+[16.026s] -- Install configuration: ""
+[16.028s] -- Execute custom install script
+[16.030s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/include/camera_info_manager/camera_info_manager/camera_info_manager.hpp
+[16.056s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/include/camera_info_manager/camera_info_manager/visibility_control.h
+[16.078s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/ament_index/resource_index/package_run_dependencies/camera_info_manager
+[16.100s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/ament_index/resource_index/parent_prefix_path/camera_info_manager
+[16.122s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/environment/ament_prefix_path.sh
+[16.143s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/environment/ament_prefix_path.dsv
+[16.164s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/environment/path.sh
+[16.182s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/environment/path.dsv
+[16.201s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/local_setup.bash
+[16.225s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/local_setup.sh
+[16.246s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/local_setup.zsh
+[16.264s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/local_setup.dsv
+[16.281s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/package.dsv
+[16.302s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/ament_index/resource_index/packages/camera_info_manager
+[16.317s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/ament_cmake_export_dependencies-extras.cmake
+[16.334s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/ament_cmake_export_targets-extras.cmake
+[16.354s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/camera_info_managerConfig.cmake
+[16.371s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/camera_info_managerConfig-version.cmake
+[16.390s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/package.xml
+[16.407s] -- Symlinking: /home/shivam/my_project/mobot/install/camera_info_manager/include/camera_info_manager/camera_info_manager/version.h
+[16.427s] -- Installing: /home/shivam/my_project/mobot/install/camera_info_manager/lib/libcamera_info_manager.so
+[16.429s] -- Set non-toolchain portion of runtime path of "/home/shivam/my_project/mobot/install/camera_info_manager/lib/libcamera_info_manager.so" to ""
+[16.430s] -- Installing: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/export_camera_info_managerExport.cmake
+[16.430s] -- Installing: /home/shivam/my_project/mobot/install/camera_info_manager/share/camera_info_manager/cmake/export_camera_info_managerExport-noconfig.cmake
+[16.439s] Invoked command in '/home/shivam/my_project/mobot/build/camera_info_manager' returned '0': AMENT_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/shivam/my_project/mobot/install/camera_calibration_parsers/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/shivam/my_project/mobot/build/camera_info_manager

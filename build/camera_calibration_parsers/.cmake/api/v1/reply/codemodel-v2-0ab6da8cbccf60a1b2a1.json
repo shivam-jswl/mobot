@@ -1,0 +1,166 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c456e0dd73f1b3532b31.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						8
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-0908a8c91ddba5d6c989.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/jazzy/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						6,
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "camera_calibration_parsers",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_generate_version_header__camera_calibration_parsers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_generate_version_header__camera_calibration_parsers-ec7e03b079a6ad0a2597.json",
+					"name" : "ament_generate_version_header__camera_calibration_parsers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera_calibration_parsers::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera_calibration_parsers-8a0bdbb48381fa5ac9ce.json",
+					"name" : "camera_calibration_parsers",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera_calibration_parsers-parse_ini::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera_calibration_parsers-parse_ini-6de1bf4cb8f0f3c03ff9.json",
+					"name" : "camera_calibration_parsers-parse_ini",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera_calibration_parsers-parse_yml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera_calibration_parsers-parse_yml-0cbbe9eaddf35c98f331.json",
+					"name" : "camera_calibration_parsers-parse_yml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "camera_calibration_parsers_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-camera_calibration_parsers_uninstall-a07bc5a1f562166059fd.json",
+					"name" : "camera_calibration_parsers_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "convert::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-convert-a53a46e63172b0248760.json",
+					"name" : "convert",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-2d16f77c51e932f33f6c.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-b0b71b268b82e15ce7c4.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-42ad81e1cec044f15b76.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/shivam/my_project/mobot/build/camera_calibration_parsers",
+		"source" : "/home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/image_common/camera_calibration_parsers"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
