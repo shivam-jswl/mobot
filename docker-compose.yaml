@@ -5,8 +5,10 @@ services:
     image: mobot_x86_x64_amd64_dev:latest
     container_name: mobot_amd64
     restart: unless-stopped
+    command: "sleep infinity"
+    working_dir: /root/mobot/
     volumes:
-      - ./../mobot:/root
+      - ./../mobot:/root/mobot/
     ports:
       - "3003:3003"
       - "4004:4004"

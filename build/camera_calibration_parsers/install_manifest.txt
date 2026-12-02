@@ -1,3 +1,0 @@
-/home/shivam/my_project/mobot/install/camera_calibration_parsers/lib/libcamera_calibration_parsers.so
-/home/shivam/my_project/mobot/install/camera_calibration_parsers/share/camera_calibration_parsers/cmake/export_camera_calibration_parsersExport.cmake
-/home/shivam/my_project/mobot/install/camera_calibration_parsers/share/camera_calibration_parsers/cmake/export_camera_calibration_parsersExport-noconfig.cmake

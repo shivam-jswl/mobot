@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/build/camera_info_manager/ament_generate_version_header/camera_info_manager/camera_info_manager/version.h

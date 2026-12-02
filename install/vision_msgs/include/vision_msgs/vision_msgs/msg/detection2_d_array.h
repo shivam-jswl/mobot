@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/build/vision_msgs/rosidl_generator_c/vision_msgs/msg/detection2_d_array.h

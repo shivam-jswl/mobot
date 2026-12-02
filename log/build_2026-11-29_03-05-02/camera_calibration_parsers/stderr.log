@@ -1,7 +1,0 @@
-gmake[2]: *** Deleting file 'camera_calibration_parsers-parse_yml'
-gmake[2]: *** Deleting file 'camera_calibration_parsers-parse_ini'
-gmake[2]: *** [CMakeFiles/camera_calibration_parsers-parse_ini.dir/build.make:145: camera_calibration_parsers-parse_ini] Interrupt
-gmake[2]: *** [CMakeFiles/camera_calibration_parsers-parse_yml.dir/build.make:145: camera_calibration_parsers-parse_yml] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:245: CMakeFiles/camera_calibration_parsers-parse_yml.dir/all] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:217: CMakeFiles/camera_calibration_parsers-parse_ini.dir/all] Interrupt
-gmake: *** [Makefile:146: all] Interrupt

@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/image_common/camera_info_manager/include/camera_info_manager/camera_info_manager.hpp

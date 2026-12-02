@@ -1,0 +1,6 @@
+{
+  "name": "mobot",
+  "dockerComposeFile": "../docker-compose.yaml",
+  "service": "mobot",
+  "workspaceFolder": "/root/mobot"
+}

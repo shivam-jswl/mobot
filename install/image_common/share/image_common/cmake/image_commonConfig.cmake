@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/build/image_common/ament_cmake_core/image_commonConfig.cmake

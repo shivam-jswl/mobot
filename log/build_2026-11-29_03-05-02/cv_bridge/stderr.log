@@ -1,7 +1,0 @@
-gmake[2]: *** [test/CMakeFiles/cv_bridge-utest.dir/build.make:90: test/CMakeFiles/cv_bridge-utest.dir/test_compression.cpp.o] Interrupt
-gmake[2]: *** [test/CMakeFiles/cv_bridge-utest.dir/build.make:76: test/CMakeFiles/cv_bridge-utest.dir/test_endian.cpp.o] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:299: test/CMakeFiles/cv_bridge-utest.dir/all] Interrupt
-gmake[2]: *** [src/CMakeFiles/cv_bridge_boost.dir/build.make:76: src/CMakeFiles/cv_bridge_boost.dir/module.cpp.o] Interrupt
-gmake[2]: *** [src/CMakeFiles/cv_bridge_boost.dir/build.make:90: src/CMakeFiles/cv_bridge_boost.dir/module_opencv4.cpp.o] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:271: src/CMakeFiles/cv_bridge_boost.dir/all] Interrupt
-gmake: *** [Makefile:146: all] Interrupt

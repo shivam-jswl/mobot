@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/shivam/my_project/mobot/build/vision_msgs/rosidl_generator_py/vision_msgs/vision_msgs_s__rosidl_typesupport_c.so" "TARGETS" "vision_msgs_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/vision_msgs")

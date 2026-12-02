@@ -1,2 +1,0 @@
-/home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport.cmake
-/home/shivam/my_project/mobot/install/cv_bridge/share/cv_bridge/cmake/export_cv_bridgeExport-noconfig.cmake

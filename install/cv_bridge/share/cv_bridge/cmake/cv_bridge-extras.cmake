@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/build/cv_bridge/ament_cmake_core/cv_bridge-extras.cmake

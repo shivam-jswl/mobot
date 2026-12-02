@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/build/image_transport/ament_cmake_core/image_transportConfig.cmake

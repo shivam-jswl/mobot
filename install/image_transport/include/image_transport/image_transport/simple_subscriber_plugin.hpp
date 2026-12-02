@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/image_common/image_transport/include/image_transport/simple_subscriber_plugin.hpp

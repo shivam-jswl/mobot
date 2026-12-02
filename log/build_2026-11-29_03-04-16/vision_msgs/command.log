@@ -1,1 +1,0 @@
-Invoking command in '/home/shivam/my_project/mobot/build/vision_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/shivam/my_project/mobot/ws_ros2/src/mobot_perception/vision_msgs/vision_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/shivam/my_project/mobot/install/vision_msgs

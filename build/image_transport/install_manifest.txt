@@ -1,2 +1,0 @@
-/home/shivam/my_project/mobot/install/image_transport/share/image_transport/cmake/export_image_transportExport.cmake
-/home/shivam/my_project/mobot/install/image_transport/share/image_transport/cmake/export_image_transportExport-noconfig.cmake

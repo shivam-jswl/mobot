@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/build/vision_msgs/rosidl_typesupport_fastrtps_c/vision_msgs/msg/detail/bounding_box2_d__rosidl_typesupport_fastrtps_c.h

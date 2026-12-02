@@ -1,3 +1,0 @@
-gmake[2]: *** [CMakeFiles/image_transport.dir/build.make:146: CMakeFiles/image_transport.dir/src/camera_subscriber.cpp.o] Interrupt
-gmake[1]: *** [CMakeFiles/Makefile2:179: CMakeFiles/image_transport.dir/all] Interrupt
-gmake: *** [Makefile:146: all] Interrupt

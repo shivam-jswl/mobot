@@ -1,1 +1,0 @@
-/home/shivam/my_project/mobot/ws_ros2/src/mobot_hardware_interface/lidar_drivers/rplidar_ros/launch/rplidar_a3_launch.py
