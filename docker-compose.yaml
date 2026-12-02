@@ -1,0 +1,12 @@
+name: project_mobot
+
+services:
+  mobot:
+    image: mobot_x86_x64_amd64_dev:latest
+    container_name: mobot_amd64
+    restart: unless-stopped
+    volumes:
+      - ./../mobot:/root
+    ports:
+      - "3003:3003"
+      - "4004:4004"
