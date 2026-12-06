@@ -19,3 +19,9 @@
 [submodule "ws_ros2/src/mobot_applications"]
 	path = ws_ros2/src/mobot_applications
 	url = https://github.com/shivam-jswl/mobot_applications.git
+[submodule "ws_ros2/src/mobot_orchestrator"]
+	path = ws_ros2/src/mobot_orchestrator
+	url = https://github.com/shivam-jswl/mobot_orchestrator.git
+[submodule "ws_ros2/src/mobot_monitor"]
+	path = ws_ros2/src/mobot_monitor
+	url = https://github.com/shivam-jswl/mobot_monitor.git
